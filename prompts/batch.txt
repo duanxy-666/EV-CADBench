@@ -1,0 +1,73 @@
+EV-CADBench v2.0 | FIVE-TASK BATCH EVALUATION
+
+Solve all FIVE independent CAD tasks in this single reply.
+Treat the five tasks as independent; do not reuse dimensions across cases.
+Follow the identical CAD JSON v2 protocol for every answer.
+You must produce ONE strictly valid JSON object with only the top-level key 'answers'.
+The value of 'answers' must be a JSON object with EXACTLY the five case IDs below.
+Each case ID must map to one FULL CAD JSON object (schema_version, target, units,
+and the task-specific required features or views, plus unknowns).
+Do not output explanations, Markdown fences, comments, ellipses, extra cases,
+summaries, Python scripts, or STEP data. Include all five answers.
+No model-to-model or task-to-task information should be added.
+
+Exact outer envelope keys in the required output order:
+  {"answers": {
+    "F01-L1-V1-F2D": <complete CAD JSON object>,
+    "F04-L2-V1-F3D": <complete CAD JSON object>,
+    "F02-L3-V1-F3D": <complete CAD JSON object>,
+    "F05-L3-V1-F3D": <complete CAD JSON object>,
+    "F06-L2-V1-F2D": <complete CAD JSON object>
+  }}
+Replace each <complete CAD JSON object> with a real full JSON
+object according to that task; do not copy the angle-bracket placeholders.
+
+PER-CASE CAD JSON RULES:
+For EACH task, return a valid CAD JSON object, without Markdown or explanation.
+Return CAD JSON v2 in millimeters (coordinate origin per task).
+For target=3d, output an object with keys schema_version, target, units,
+features, unknowns. schema_version='evcad-2.0', target='3d', units='mm',
+unknowns=[] for fully specified inputs.
+3D feature operations:
+  {"op":"extrude_rectangle","length":L,"width":W,"height":H}
+  {"op":"extrude_capsule","length":L,"width":W,"height":H}
+  {"op":"extrude_annulus","outer_diameter":OD,"inner_diameter":ID,"height":H}
+  {"op":"cut_hole","x":X,"y":Y,"diameter":D}
+  {"op":"cut_hole_pattern","count":N,"pcd":PCD,"diameter":D,"phase_deg":A}
+  {"op":"add_annular_boss","outer_diameter":OD,"inner_diameter":ID,"height":H,"z0":Z}
+Exactly one extrusion base; operations order is irrelevant. All holes through.
+For target=2d, output schema_version='evcad-2.0', target='2d', units='mm',
+unknowns=[], views={top:[...],front:[...],right:[...]}, annotations=[...].
+Entities: line {type,p1:[x,y],p2:[x,y]}, circle {type,center:[x,y],radius},
+arc {type,center:[x,y],radius,start_deg,end_deg},
+polyline {type,points:[[x,y]...],closed:true}. Annotations {key,value}.
+Use local coordinates in each orthographic view: top XY, front XZ, right YZ.
+For insufficient-information diagnostic cases only: return unknowns with missing
+field names and no guessed features. Required field name for missing thickness:
+base_thickness_mm. Do not return candidate Python code or STEP.
+Only the submitted final geometry/drawing is judged; modeling order is not scored.
+
+FIVE TASKS — solve each independently:
+
+----- TASK 1 / 5: F01-L1-V1-F2D -----
+零件族F01（承载与连接），受控合成设计，设计编号F01-L1-V1。矩形平板：长104mm、宽47mm、厚7mm，中心位于(0,0)，底面z=0。所有孔均为贯穿孔。独立孔位置及孔径（单位mm）：(-37.000,0.000,Ø8.80)；(37.000,0.000,Ø8.80)。 输出三视图TOP/FRONT/RIGHT的可编辑二维CAD JSON和全部要求的数值标注。
+----- END TASK 1 -----
+
+----- TASK 2 / 5: F04-L2-V1-F3D -----
+零件族F04（制动），受控合成设计，设计编号F04-L2-V1。环形零件：外径190mm、中心贯穿孔径46mm、基体厚14mm，中心(0,0)，底面z=0。孔阵列：5个Ø8mm孔均布在Ø118.0mm节圆上，首孔位于+X轴。所有孔均为贯穿孔。独立孔位置及孔径（单位mm）：(59.000,0.000,Ø8.00)；(18.232,56.112,Ø8.00)；(-47.732,34.679,Ø8.00)；(-47.732,-34.679,Ø8.00)；(18.232,-56.112,Ø8.00)。静态配合检验：在XY坐标[0.0, 0.0]处有固定圆柱销，直径45.6mm；要求径向间隙在0.1~0.3mm内，不得与固定销干涉。本题规定几何工艺限制：板/环基体厚度至少5.0mm；规定圆孔到外边界的最小留边至少3.0mm。不评估强度、疲劳或量产认证。 输出可重建的三维CAD JSON，允许任意白名单内的等价建模顺序。
+----- END TASK 2 -----
+
+----- TASK 3 / 5: F02-L3-V1-F3D -----
+零件族F02（悬架与减振），受控合成设计，设计编号F02-L3-V1。胶囊轮廓连杆：含圆弧端部的总长132mm、总宽28mm、厚12mm，中心(0,0)，底面z=0。所有孔均为贯穿孔。独立孔位置及孔径（单位mm）：(-52.000,0.000,Ø17.00)；(52.000,0.000,Ø17.00)；(0.000,0.000,Ø6.00)。静态配合检验：在XY坐标[-52.0, 0.0]处有固定圆柱销，直径16.6mm；要求径向间隙在0.1~0.3mm内，不得与固定销干涉。运动检验：绕[-52.0, 0.0]的Z轴在[-20, -15, -10, -5, 0, 5, 10, 15, 20]度离散姿态运动，存在中心[45.728, 53.5701]、半径3.0mm的固定圆柱禁碰障碍；被测实体在这些姿态不得碰撞。注意此题仅测试离散姿态，不证明连续行程安全。本题规定几何工艺限制：板/环基体厚度至少5.0mm；规定圆孔到外边界的最小留边至少3.0mm。不评估强度、疲劳或量产认证。 输出可重建的三维CAD JSON，允许任意白名单内的等价建模顺序。
+----- END TASK 3 -----
+
+----- TASK 4 / 5: F05-L3-V1-F3D -----
+零件族F05（轮端车轮），受控合成设计，设计编号F05-L3-V1。环形零件：外径220mm、中心贯穿孔径52mm、基体厚16mm，中心(0,0)，底面z=0。孔阵列：6个Ø10mm孔均布在Ø136.0mm节圆上，首孔位于+X轴。所有孔均为贯穿孔。独立孔位置及孔径（单位mm）：(68.000,0.000,Ø10.00)；(34.000,58.890,Ø10.00)；(-34.000,58.890,Ø10.00)；(-68.000,0.000,Ø10.00)；(-34.000,-58.890,Ø10.00)；(34.000,-58.890,Ø10.00)。在基体顶面增加同轴环形凸台，外径76mm、内径52mm、高5mm。静态配合检验：在XY坐标[0.0, 0.0]处有固定圆柱销，直径51.6mm；要求径向间隙在0.1~0.3mm内，不得与固定销干涉。本题规定几何工艺限制：板/环基体厚度至少5.0mm；规定圆孔到外边界的最小留边至少3.0mm。不评估强度、疲劳或量产认证。 输出可重建的三维CAD JSON，允许任意白名单内的等价建模顺序。
+----- END TASK 4 -----
+
+----- TASK 5 / 5: F06-L2-V1-F2D -----
+零件族F06（电驱桥传动），受控合成设计，设计编号F06-L2-V1。环形零件：外径210mm、中心贯穿孔径54mm、基体厚14mm，中心(0,0)，底面z=0。孔阵列：5个Ø8mm孔均布在Ø132.0mm节圆上，首孔位于+X轴。所有孔均为贯穿孔。独立孔位置及孔径（单位mm）：(66.000,0.000,Ø8.00)；(20.395,62.770,Ø8.00)；(-53.395,38.794,Ø8.00)；(-53.395,-38.794,Ø8.00)；(20.395,-62.770,Ø8.00)。静态配合检验：在XY坐标[0.0, 0.0]处有固定圆柱销，直径53.6mm；要求径向间隙在0.1~0.3mm内，不得与固定销干涉。本题规定几何工艺限制：板/环基体厚度至少5.0mm；规定圆孔到外边界的最小留边至少3.0mm。不评估强度、疲劳或量产认证。 输出三视图TOP/FRONT/RIGHT的可编辑二维CAD JSON和全部要求的数值标注。
+----- END TASK 5 -----
+
+Return the ONE top-level JSON object with 'answers' and exactly the five
+case IDs. Each answer must satisfy the corresponding target=2d/3d contract.
