@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EV-CADBench CAD JSON v2 (controlled synthetic subset)",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "target",
+        "units",
+        "features",
+        "unknowns"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "evcad-2.0"
+        },
+        "target": {
+          "const": "3d"
+        },
+        "units": {
+          "const": "mm"
+        },
+        "features": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 120,
+          "items": {
+            "type": "object",
+            "required": [
+              "op"
+            ]
+          }
+        },
+        "unknowns": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "target",
+        "units",
+        "views",
+        "annotations",
+        "unknowns"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "evcad-2.0"
+        },
+        "target": {
+          "const": "2d"
+        },
+        "units": {
+          "const": "mm"
+        },
+        "views": {
+          "type": "object",
+          "required": [
+            "top",
+            "front",
+            "right"
+          ],
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "annotations": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "unknowns": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}
