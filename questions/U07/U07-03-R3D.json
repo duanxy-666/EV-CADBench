@@ -1,0 +1,52 @@
+{
+  "id": "U07-03-R3D",
+  "unit": "U07",
+  "component_id": "U07-03",
+  "task_type": "R-3D",
+  "target": "3d",
+  "title": "蔚来 ET5 胎压监测模块（DTPMS）｜照片逆向三维",
+  "difficulty": "L3",
+  "question_text": "【U07 单元｜R-3D】目标零件：蔚来 ET5 胎压监测模块（DTPMS）。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：传感器感测面、固定面、线束出口、底部及不同方向的局部实拍。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。重建内容包括：直接式胎压监测模块的弧形底座和固定锁紧件；关键安装基准：轮辋内表面接触基准与气嘴接口。请使用受控 CAD JSON 的 parts、features 和必要的装配关系表达实体，优先保证可观察区域的形状、孔轴及接触面正确。特别留意：模块内部电池与电路不可观察。未公开的内部腔体、精密公差、材料不能从照片唯一确定，应明确写入 unknowns。最终评测会使用相同物理样件的人工审核 CAD/扫描真值，而非其他车型替代品。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "传感器感测面、固定面、线束出口、底部及不同方向的局部实拍"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "3d",
+    "units": "normalized",
+    "required_structure": [
+      "parts",
+      "joints",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "critical_interface": "轮辋内表面接触基准与气嘴接口",
+    "functional_rule": "外形与安装点可评分，内部电子结构应标记未知",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "NIO_ET5_REACH",
+    "source_url": "https://cdn-udp-public.eu.nio.com/www-nio/cdn-static/luban/nextjs/images/bf990d389d9a18fe9f93fc8c86ccc3ac8284cd6b114938b46447cd3f37213561/esg/regulations/ET5_Communication_REACH_Art.33.pdf",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "ET5",
+    "configuration": "2022+",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

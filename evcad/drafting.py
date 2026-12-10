@@ -7,82 +7,55 @@ from shapely.ops import unary_union, polygonize
 OFFSETS={"top":(0,0),"front":(0,-500),"right":(500,-500)}
 DIMS={"top":"TOP","front":"FRONT","right":"RIGHT"}
 
-def polyrect(x0,y0,x1,y1):
-    return {"type":"polyline",
-            "points":[[x0,y0],[x1,y0],[x1,y1],[x0,y1]],
-            "closed":True}
-def circ(x,y,r):
-    return {"type":"circle","center":[x,y],"radius":r}
-def linear(p1,p2):
-    return {"type":"line","p1":p1,"p2":p2}
+def _view_extents(views):
+    magnitude=1.
+    for entities in views.values():
+        for ent in entities:
+            if ent["type"] in ("circle","arc"):
+                pts=[ent["center"]]
+                radius=ent["radius"]
+            elif ent["type"]=="line":
+                pts=[ent["p1"],ent["p2"]]
+                radius=0
+            else:
+                pts=ent["points"]
+                radius=0
+            for x,y in pts:
+                magnitude=max(magnitude,abs(x)+radius,abs(y)+radius)
+    step=max(100.,4*magnitude)
+    return {"top":(0.,0.),"front":(0.,-step),"right":(step,-step)}
 
-def authored_views(spec):
-    """Authored reference 2D entities derived from source specs, NOT any model answer."""
-    shape=spec["shape_kind"]
-    b=spec["base"]
-    h=b["height"]
-    if shape=="plate":
-        length,width=b["length"],b["width"]
-        top=[polyrect(-length/2,-width/2,length/2,width/2)]
-    elif shape=="capsule":
-        length,width=b["length"],b["width"]
-        r=width/2
-        x=length/2-r
-        top=[linear([-x,r],[x,r]),linear([x,-r],[-x,-r]),
-             {"type":"arc","center":[x,0],"radius":r,"start_deg":-90,"end_deg":90},
-             {"type":"arc","center":[-x,0],"radius":r,"start_deg":90,"end_deg":270}]
-    else:
-        length=width=b["outer_diameter"]
-        top=[circ(0,0,length/2),circ(0,0,b["inner_diameter"]/2)]
-        if b.get("boss_outer_diameter"):
-            top.append(circ(0,0,b["boss_outer_diameter"]/2))
-    for hole in spec["through_holes"]:
-        top.append(circ(hole["x"],hole["y"],hole["diameter"]/2))
-    front=[polyrect(-length/2,0,length/2,h)]
-    right=[polyrect(-width/2,0,width/2,h)]
-    if b.get("boss_height"):
-        r=b["boss_outer_diameter"]/2
-        front.append(polyrect(-r,h,r,h+b["boss_height"]))
-        right.append(polyrect(-r,h,r,h+b["boss_height"]))
-    return {"top":top,"front":front,"right":right}
 
-def expected_annotations(spec):
-    b=spec["base"]
-    if spec["shape_kind"]=="ring":
-        vals={"outer_diameter":b["outer_diameter"],
-              "inner_diameter":b["inner_diameter"],
-              "base_thickness":b["height"],
-              "bolt_count":b["bolt_count"],
-              "bolt_pcd":b["bolt_pcd"],
-              "bolt_diameter":b["bolt_diameter"]}
-        if b.get("boss_height"):
-            vals.update({"boss_outer_diameter":b["boss_outer_diameter"],
-                         "boss_height":b["boss_height"]})
-    else:
-        vals={"length":b["length"],"width":b["width"],
-              "base_thickness":b["height"],
-              "hole_count":len(spec["through_holes"])}
-        for i,hole in enumerate(spec["through_holes"]):
-            vals[f"hole_{i+1}_x"]=hole["x"]
-            vals[f"hole_{i+1}_y"]=hole["y"]
-            vals[f"hole_{i+1}_diameter"]=hole["diameter"]
-    return [{"key":k,"value":v} for k,v in vals.items()]
+def view_layout(doc):
+    """Read per-file view placements; v2 DXF files fall back to legacy offsets."""
+    offsets={}
+    for ent in doc.modelspace():
+        if ent.dxf.layer!="VIEW_META" or ent.dxftype()!="TEXT":
+            continue
+        text=ent.dxf.text
+        parts=text.split("|")
+        if len(parts)!=3 or parts[0] not in DIMS:
+            continue
+        try:
+            offsets[parts[0]]=(float(parts[1]),float(parts[2]))
+        except ValueError:
+            continue
+    return offsets if set(offsets)==set(DIMS) else OFFSETS
 
-def authored_answer2d(spec):
-    return {
-        "schema_version":"evcad-2.0","target":"2d","units":"mm",
-        "views":authored_views(spec),
-        "annotations":expected_annotations(spec),
-        "unknowns":[]
-    }
 
 def export_dxf(doc_json,path):
     doc=ezdxf.new("R2010",setup=True)
+    doc.units=ezdxf.units.MM if doc_json.get("units")=="mm" else 0
     ms=doc.modelspace()
+    offsets=_view_extents(doc_json["views"])
+    doc.layers.new("VIEW_META")
+    for view,(x,y) in offsets.items():
+        ms.add_text(f"{view}|{x}|{y}",dxfattribs={
+            "height":1,"insert":(0,0),"layer":"VIEW_META"})
     for view,ents in doc_json["views"].items():
         layer=DIMS[view]
         doc.layers.new(layer)
-        ox,oy=OFFSETS[view]
+        ox,oy=offsets[view]
         for e in ents:
             kind=e["type"]
             if kind=="circle":
@@ -100,9 +73,10 @@ def export_dxf(doc_json,path):
                            e["radius"],e["start_deg"],e["end_deg"],
                            dxfattribs={"layer":layer})
     doc.layers.new("DIMENSIONS")
+    txtx=offsets["right"][0]
     for idx,a in enumerate(doc_json["annotations"]):
         ms.add_text(f"{a['key']}={a['value']}",
-                    dxfattribs={"height":3,"insert":(500,0-8*idx),
+                    dxfattribs={"height":3,"insert":(txtx,0-8*idx),
                                 "layer":"DIMENSIONS"})
     Path(path).parent.mkdir(parents=True,exist_ok=True)
     doc.saveas(str(path))
@@ -132,11 +106,12 @@ def _curve_points(entity,offs):
 def dxf_view_curves(path):
     doc=ezdxf.readfile(str(path))
     res={}
+    offsets=view_layout(doc)
     for view,layer in DIMS.items():
         curves=[]
         for e in doc.modelspace():
             if e.dxf.layer!=layer:continue
-            pts=_curve_points(e,OFFSETS[view])
+            pts=_curve_points(e,offsets[view])
             if len(pts)>=2:
                 line=LineString(pts)
                 if line.length>0:curves.append(line)

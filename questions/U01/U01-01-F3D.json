@@ -1,0 +1,134 @@
+{
+  "id": "U01-01-F3D",
+  "unit": "U01",
+  "component_id": "U01-01",
+  "task_type": "F-3D",
+  "target": "3d",
+  "title": "蔚来 ET5 空心铝压铸副车架｜正向三维设计",
+  "difficulty": "L4",
+  "question_text": "【U01 单元｜F-3D】设计对象：蔚来 ET5 空心铝压铸副车架。需创建能表达以下形态的参数化 CAD：空心铸造副车架的主梁、横梁和局部加强肋过渡。空间基准：车身固定座与悬架铰点之间的空间基准关系。题目给定右手坐标系，X×Y×Z 设计外包络 1060×730×180 mm；接口基准：mount_a 中心[-349.8, -226.3, 0] mm，孔/接口轴向[0, 0, 1]，参考径16 mm；mount_b 中心[-349.8, 226.3, 0] mm，孔/接口轴向[0, 0, 1]，参考径16 mm；mount_c 中心[349.8, 226.3, 0] mm，孔/接口轴向[0, 0, 1]，参考径16 mm；mount_d 中心[349.8, -226.3, 0] mm，孔/接口轴向[0, 0, 1]，参考径16 mm。预留禁入长方体中心[137.8, -248.2, 90.0] mm、尺寸[106.0, 102.2, 45.0] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。提交一份单根 JSON，使用受控参数化特征序列及零件位姿描述非对称实体、孔槽、局部圆角与必要的多体接口；不要直接提交STEP、Python脚本或渲染图。功能检查重点：车身连接孔与悬架接口分组，禁止主梁侵入已给避让区。CAD 必须是真正可计算的有效实体，而不是用外包络盒或任意零件名称代替完整几何。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 1060,
+        "y": 730,
+        "z": 180
+      },
+      "interface_features": [
+        {
+          "id": "mount_a",
+          "center_mm": [
+            -349.8,
+            -226.3,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 16
+        },
+        {
+          "id": "mount_b",
+          "center_mm": [
+            -349.8,
+            226.3,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 16
+        },
+        {
+          "id": "mount_c",
+          "center_mm": [
+            349.8,
+            226.3,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 16
+        },
+        {
+          "id": "mount_d",
+          "center_mm": [
+            349.8,
+            -226.3,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 16
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          137.8,
+          -248.2,
+          90.0
+        ],
+        "size_mm": [
+          106.0,
+          102.2,
+          45.0
+        ]
+      },
+      "length_tolerance_mm": 6.4,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "3d",
+    "units": "mm",
+    "required_structure": [
+      "parts",
+      "joints",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "critical_interface": "车身固定座与悬架铰点之间的空间基准关系",
+    "functional_rule": "车身连接孔与悬架接口分组，禁止主梁侵入已给避让区",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "NIO_ET5_EU",
+    "source_url": "https://www-global-eu.nio.com/et5",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "ET5",
+    "configuration": "2022+",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

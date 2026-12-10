@@ -1,0 +1,164 @@
+[
+  {
+    "id": "TESLA_M3_24",
+    "organization": "Tesla",
+    "title": "Model 3 (2024+) Service Manual",
+    "url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/",
+    "evidence_scope": "官方维修目录，包含底盘、转向、制动、轮端、电驱、传感器和高压电池相关维修条目",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "TESLA_M3_17",
+    "organization": "Tesla",
+    "title": "Model 3 (2017–2023) Service Manual",
+    "url": "https://service.tesla.com/docs/Model3/ServiceManual/en-us/",
+    "evidence_scope": "官方维修目录，含后悬架高度传感器等早期零件",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "TESLA_CYBER",
+    "organization": "Tesla",
+    "title": "Cybertruck Service Manual",
+    "url": "https://service.tesla.com/docs/Cybertruck/ServiceManual/en-us/",
+    "evidence_scope": "官方维修目录，含前转向机内拉杆",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "NIO_ET5_REACH",
+    "organization": "NIO",
+    "title": "ET5 REACH Article 33, v1.1",
+    "url": "https://cdn-udp-public.eu.nio.com/www-nio/cdn-static/luban/nextjs/images/bf990d389d9a18fe9f93fc8c86ccc3ac8284cd6b114938b46447cd3f37213561/esg/regulations/ET5_Communication_REACH_Art.33.pdf",
+    "evidence_scope": "蔚来官方零部件列名披露；此表只列部分化学物质相关产品，不是完整维修BOM",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "NIO_ET5",
+    "organization": "NIO",
+    "title": "ET5 Model Information",
+    "url": "https://www.nio.com/et5",
+    "evidence_scope": "蔚来官方量产车型资料，五连杆悬架、前四活塞制动、轻量化压铸结构",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "NIO_ET5_EU",
+    "organization": "NIO",
+    "title": "ET5 European Model Information",
+    "url": "https://www-global-eu.nio.com/et5",
+    "evidence_scope": "蔚来官方车型资料，直接描述空心铝压铸副车架",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "BYD_SEAL",
+    "organization": "BYD",
+    "title": "SEAL Technical Overview",
+    "url": "https://media.byd.com/byd-seal-arrives-in-europe-setting-the-standard-in-breakthrough-technology-and-stunning-design/?lang=eng",
+    "evidence_scope": "比亚迪官方量产海豹技术资料：双叉臂、五连杆、CTB",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "BYD_SEAL_EU",
+    "organization": "BYD",
+    "title": "SEAL 8-in-1 Drive & CTB",
+    "url": "https://www.byd.com/eu/electric-cars/seal",
+    "evidence_scope": "比亚迪官方海豹整车资料：结构性CTB电池和八合一电驱",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "XPENG_P7PLUS",
+    "organization": "XPENG",
+    "title": "P7+ Launch",
+    "url": "https://www.xpeng.com/news/01930746569a92fa54be8a0282aa0031",
+    "evidence_scope": "小鹏官方P7+量产发布：双叉臂、五连杆、前后压铸结构",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "XPENG_G6",
+    "organization": "XPENG",
+    "title": "G6 Specifications",
+    "url": "https://www.xpeng.com/ae/g6specs.html",
+    "evidence_scope": "小鹏官方G6配置：SACHS多阀减振器、前后通风制动盘、一体式制动系统",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "XPENG_G6_BODY",
+    "organization": "XPENG",
+    "title": "G6 Body Platform",
+    "url": "https://www.xpeng.com/ae/g6.html",
+    "evidence_scope": "小鹏官方G6平台技术介绍：电池与车身的承载集成",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "XIAOMI_YU7",
+    "organization": "Xiaomi",
+    "title": "Xiaomi YU7 Launch Details",
+    "url": "https://www.mi.com/sg/discover/article?id=4951",
+    "evidence_scope": "小米官方YU7量产发布：前双叉臂、后五连杆、双腔空气弹簧、四活塞Brembo卡钳",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "VW_ID4_CHASSIS",
+    "organization": "Volkswagen",
+    "title": "ID.4 Chassis",
+    "url": "https://www.volkswagen-newsroom.com/en/press-releases/well-balanced-and-sporty-at-the-same-time-the-new-id4-chassis-6618",
+    "evidence_scope": "大众官方ID.4底盘说明：前麦弗逊、后五连杆、副车架、制动",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "VW_ID4_DRUM",
+    "organization": "Volkswagen",
+    "title": "ID.4 Pro 4MOTION Chassis",
+    "url": "https://www.volkswagen-newsroom.com/en/volkswagen-id4-pro-4motion-15130/chassis-15132",
+    "evidence_scope": "大众官方量产车型说明：后轮鼓式制动",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "VW_ID4_BATTERY",
+    "organization": "Volkswagen",
+    "title": "ID.4 Battery and Charging Options",
+    "url": "https://www.volkswagen-newsroom.com/en/the-id4-from-volkswagen-15712/battery-and-charging-options-15721",
+    "evidence_scope": "大众官方ID.4：电池壳体与车身连接、可更换铝合金电池下护板",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "HYUNDAI_EGMP",
+    "organization": "Hyundai",
+    "title": "E-GMP Platform (Production Applications)",
+    "url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000000812",
+    "evidence_scope": "现代官方E-GMP结构与量产集成驱动轴技术",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "HYUNDAI_IONIQ5",
+    "organization": "Hyundai",
+    "title": "IONIQ 5 Technical Specifications",
+    "url": "https://www.hyundai.com/content/dam/hyundai/au/en/models/ioniq5/images/IONIQ5_SpecTable_Sept_2021.pdf",
+    "evidence_scope": "现代官方IONIQ 5详细技术参数：R-MDPS、制动盘、减速传动及驱动配置",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "MERCEDES_EQS",
+    "organization": "Mercedes-Benz",
+    "title": "Rear-axle Steering Production Engineering",
+    "url": "https://group.mercedes-benz.com/technology/innovation/development/accident-free-driving.html",
+    "evidence_scope": "奔驰官方有关后桥转向量产应用的技术说明；执行器单件未在该页面独立定型",
+    "primary_source": true,
+    "verified_on": "2026-12-10"
+  }
+]

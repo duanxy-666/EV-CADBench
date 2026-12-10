@@ -1,0 +1,132 @@
+{
+  "id": "U08-03-F2D",
+  "unit": "U08",
+  "component_id": "U08-03",
+  "task_type": "F-2D",
+  "target": "2d",
+  "title": "比亚迪海豹 CTB 车身承载式电池包｜正向二维设计",
+  "difficulty": "L4",
+  "question_text": "【U08 单元｜F-2D】设计对象：比亚迪海豹 CTB 车身承载式电池包。需体现的真实机械结构类别为：CTB承载式电池壳体的车身接口与周边密封边。设计轴线与接口：电池顶盖承载面与车身侧向固定接口。题目给定右手坐标系，X×Y×Z 设计外包络 2080×1450×185 mm；接口基准：mount_a 中心[-686.4, -449.5, 0] mm，孔/接口轴向[0, 0, 1]，参考径16 mm；mount_b 中心[-686.4, 449.5, 0] mm，孔/接口轴向[0, 0, 1]，参考径16 mm；mount_c 中心[686.4, 449.5, 0] mm，孔/接口轴向[0, 0, 1]，参考径16 mm；mount_d 中心[686.4, -449.5, 0] mm，孔/接口轴向[0, 0, 1]，参考径16 mm。预留禁入长方体中心[270.4, -493.0, 92.5] mm、尺寸[208.0, 203.0, 46.2] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。请输出 TOP(XY)、FRONT(XZ)、RIGHT(YZ) 三个可编辑二维正交视图的 CAD JSON，画出实际可见的外轮廓、接口孔轴/定位圈，给出已知尺寸的 annotations，不得只把外包络画成矩形替代零件。设计验收关注：承载接口、维修开口和密封边界不能混淆；请保持图元闭合和多视图投影关系一致。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 2080,
+        "y": 1450,
+        "z": 185
+      },
+      "interface_features": [
+        {
+          "id": "mount_a",
+          "center_mm": [
+            -686.4,
+            -449.5,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 16
+        },
+        {
+          "id": "mount_b",
+          "center_mm": [
+            -686.4,
+            449.5,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 16
+        },
+        {
+          "id": "mount_c",
+          "center_mm": [
+            686.4,
+            449.5,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 16
+        },
+        {
+          "id": "mount_d",
+          "center_mm": [
+            686.4,
+            -449.5,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 16
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          270.4,
+          -493.0,
+          92.5
+        ],
+        "size_mm": [
+          208.0,
+          203.0,
+          46.2
+        ]
+      },
+      "length_tolerance_mm": 12.5,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "mm",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "critical_interface": "电池顶盖承载面与车身侧向固定接口",
+    "functional_rule": "承载接口、维修开口和密封边界不能混淆",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "BYD_SEAL_EU",
+    "source_url": "https://www.byd.com/eu/electric-cars/seal",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "SEAL",
+    "configuration": "2023+",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

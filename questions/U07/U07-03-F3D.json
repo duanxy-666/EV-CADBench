@@ -1,0 +1,106 @@
+{
+  "id": "U07-03-F3D",
+  "unit": "U07",
+  "component_id": "U07-03",
+  "task_type": "F-3D",
+  "target": "3d",
+  "title": "蔚来 ET5 胎压监测模块（DTPMS）｜正向三维设计",
+  "difficulty": "L3",
+  "question_text": "【U07 单元｜F-3D】设计对象：蔚来 ET5 胎压监测模块（DTPMS）。需创建能表达以下形态的参数化 CAD：直接式胎压监测模块的弧形底座和固定锁紧件。空间基准：轮辋内表面接触基准与气嘴接口。题目给定右手坐标系，X×Y×Z 设计外包络 98×58×38 mm；接口基准：sensor_fix 中心[-27.4, 0, 0] mm，孔/接口轴向[0, 0, 1]，参考径5 mm；sensor_reference 中心[33.3, 0, 3.8] mm，孔/接口轴向[1, 0, 0]，参考径7.6 mm。预留禁入长方体中心[12.7, -19.7, 19.0] mm、尺寸[9.8, 8.1, 9.5] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。提交一份单根 JSON，使用受控参数化特征序列及零件位姿描述非对称实体、孔槽、局部圆角与必要的多体接口；不要直接提交STEP、Python脚本或渲染图。功能检查重点：外形与安装点可评分，内部电子结构应标记未知。CAD 必须是真正可计算的有效实体，而不是用外包络盒或任意零件名称代替完整几何。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 98,
+        "y": 58,
+        "z": 38
+      },
+      "interface_features": [
+        {
+          "id": "sensor_fix",
+          "center_mm": [
+            -27.4,
+            0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 5
+        },
+        {
+          "id": "sensor_reference",
+          "center_mm": [
+            33.3,
+            0,
+            3.8
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "nominal_diameter_mm": 7.6
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          12.7,
+          -19.7,
+          19.0
+        ],
+        "size_mm": [
+          9.8,
+          8.1,
+          9.5
+        ]
+      },
+      "length_tolerance_mm": 1.0,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "3d",
+    "units": "mm",
+    "required_structure": [
+      "parts",
+      "joints",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "critical_interface": "轮辋内表面接触基准与气嘴接口",
+    "functional_rule": "外形与安装点可评分，内部电子结构应标记未知",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "NIO_ET5_REACH",
+    "source_url": "https://cdn-udp-public.eu.nio.com/www-nio/cdn-static/luban/nextjs/images/bf990d389d9a18fe9f93fc8c86ccc3ac8284cd6b114938b46447cd3f37213561/esg/regulations/ET5_Communication_REACH_Art.33.pdf",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "ET5",
+    "configuration": "2022+",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

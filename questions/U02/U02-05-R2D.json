@@ -1,0 +1,50 @@
+{
+  "id": "U02-05-R2D",
+  "unit": "U02",
+  "component_id": "U02-05",
+  "task_type": "R-2D",
+  "target": "2d",
+  "title": "小鹏 G6 SACHS 多阀减振器｜照片逆向二维",
+  "difficulty": "L3",
+  "question_text": "【U02 单元｜R-2D】目标零件：小鹏 G6 SACHS 多阀减振器。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：车轮侧、车身侧、上方、下方及各连接端细节；柔性零件须说明工作姿态。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。观察重点：多阀减振器的外筒、端部轴承和阀体安装位置。请从照片重建 TOP、FRONT、RIGHT 三个正交投影的 CAD JSON，还原可见轮廓、孔系和基准关系，尤其要确认：减振器轴向基准、上下连接端。对于阀体盖与主缸体的局部外形遮挡，若照片无从确定具体形状或尺寸，请在 unknowns 中标记，而不是照搬其他车型的结构。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "车轮侧、车身侧、上方、下方及各连接端细节；柔性零件须说明工作姿态"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "normalized",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2"
+    ],
+    "critical_interface": "减振器轴向基准、上下连接端",
+    "functional_rule": "伸缩方向和外壳固连关系必须一致",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "XPENG_G6",
+    "source_url": "https://www.xpeng.com/ae/g6specs.html",
+    "source_evidence_level": "named_part",
+    "vehicle": "G6",
+    "configuration": "2025版官方配置",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

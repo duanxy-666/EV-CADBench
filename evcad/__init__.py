@@ -1,1 +1,1 @@
-__version__ = "2.0.0-synthetic"
+"""Controlled JSON-to-CAD reconstruction and contract-based evaluation."""

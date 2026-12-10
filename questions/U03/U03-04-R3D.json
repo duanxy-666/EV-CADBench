@@ -1,0 +1,52 @@
+{
+  "id": "U03-04-R3D",
+  "unit": "U03",
+  "component_id": "U03-04",
+  "task_type": "R-3D",
+  "target": "3d",
+  "title": "现代 IONIQ 5 齿条式电动助力转向器｜照片逆向三维",
+  "difficulty": "L4",
+  "question_text": "【U03 单元｜R-3D】目标零件：现代 IONIQ 5 齿条式电动助力转向器。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：转向器或转向连杆的前后面、两端视角及电机或球头接头特写。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。重建内容包括：齿条式电助力转向机的长条主壳与电子动力支架；关键安装基准：齿条轴线、安装座及电机凸台。请使用受控 CAD JSON 的 parts、features 和必要的装配关系表达实体，优先保证可观察区域的形状、孔轴及接触面正确。特别留意：壳体局部曲面与防尘护套重叠。未公开的内部腔体、精密公差、材料不能从照片唯一确定，应明确写入 unknowns。最终评测会使用相同物理样件的人工审核 CAD/扫描真值，而非其他车型替代品。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "转向器或转向连杆的前后面、两端视角及电机或球头接头特写"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "3d",
+    "units": "normalized",
+    "required_structure": [
+      "parts",
+      "joints",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "critical_interface": "齿条轴线、安装座及电机凸台",
+    "functional_rule": "齿条运动包络和外部固定座不允许干涉",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "HYUNDAI_IONIQ5",
+    "source_url": "https://www.hyundai.com/content/dam/hyundai/au/en/models/ioniq5/images/IONIQ5_SpecTable_Sept_2021.pdf",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "IONIQ 5",
+    "configuration": "2021+",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

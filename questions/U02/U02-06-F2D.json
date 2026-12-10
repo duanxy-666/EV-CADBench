@@ -1,0 +1,104 @@
+{
+  "id": "U02-06-F2D",
+  "unit": "U02",
+  "component_id": "U02-06",
+  "task_type": "F-2D",
+  "target": "2d",
+  "title": "特斯拉 Model 3 后束角连杆｜正向二维设计",
+  "difficulty": "L3",
+  "question_text": "【U02 单元｜F-2D】设计对象：特斯拉 Model 3 后束角连杆。需体现的真实机械结构类别为：后束角连杆的两端连接结构及长度调整区。设计轴线与接口：轮端与副车架端球铰中心线。题目给定右手坐标系，X×Y×Z 设计外包络 455×80×65 mm；接口基准：axial_in 中心[-191.1, 0, 32.5] mm，孔/接口轴向[1, 0, 0]，参考径19.5 mm；axial_out 中心[191.1, 0, 32.5] mm，孔/接口轴向[1, 0, 0]，参考径19.5 mm。预留禁入长方体中心[59.1, -27.2, 32.5] mm、尺寸[45.5, 11.2, 16.2] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。请输出 TOP(XY)、FRONT(XZ)、RIGHT(YZ) 三个可编辑二维正交视图的 CAD JSON，画出实际可见的外轮廓、接口孔轴/定位圈，给出已知尺寸的 annotations，不得只把外包络画成矩形替代零件。设计验收关注：两端接口位置和有效伸缩空间不得互相矛盾；请保持图元闭合和多视图投影关系一致。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 455,
+        "y": 80,
+        "z": 65
+      },
+      "interface_features": [
+        {
+          "id": "axial_in",
+          "center_mm": [
+            -191.1,
+            0,
+            32.5
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "nominal_diameter_mm": 19.5
+        },
+        {
+          "id": "axial_out",
+          "center_mm": [
+            191.1,
+            0,
+            32.5
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "nominal_diameter_mm": 19.5
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          59.1,
+          -27.2,
+          32.5
+        ],
+        "size_mm": [
+          45.5,
+          11.2,
+          16.2
+        ]
+      },
+      "length_tolerance_mm": 2.7,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "mm",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "critical_interface": "轮端与副车架端球铰中心线",
+    "functional_rule": "两端接口位置和有效伸缩空间不得互相矛盾",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "TESLA_M3_24",
+    "source_url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/",
+    "source_evidence_level": "named_part",
+    "vehicle": "Model 3",
+    "configuration": "2024+",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

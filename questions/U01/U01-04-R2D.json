@@ -1,0 +1,53 @@
+{
+  "id": "U01-04-R2D",
+  "unit": "U01",
+  "component_id": "U01-04",
+  "task_type": "R-2D",
+  "target": "2d",
+  "title": "大众 ID.4 后悬架副车架｜照片逆向二维",
+  "difficulty": "L4",
+  "question_text": "【U01 单元｜R-2D】目标零件：大众 ID.4 后悬架副车架。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：实物的顶面、底面、侧面及连接座局部照片，确保能看到筋板与腔口。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。观察重点：五连杆后悬架副车架的前后安装座和横向梁。请从照片重建 TOP、FRONT、RIGHT 三个正交投影的 CAD JSON，还原可见轮廓、孔系和基准关系，尤其要确认：五个连杆的独立安装位置与车身隔振接口。对于横梁下表面、衬套安装套筒和加强片，若照片无从确定具体形状或尺寸，请在 unknowns 中标记，而不是照搬其他车型的结构。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "实物的顶面、底面、侧面及连接座局部照片，确保能看到筋板与腔口",
+    "public_photo_source_candidates": [
+      "PIC-VW-ID4-SUBFRAME-01"
+    ]
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "normalized",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2"
+    ],
+    "critical_interface": "五个连杆的独立安装位置与车身隔振接口",
+    "functional_rule": "连杆安装轴方向正确，车身连接座不得相互穿透",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "VW_ID4_CHASSIS",
+    "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/well-balanced-and-sporty-at-the-same-time-the-new-id4-chassis-6618",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "ID.4",
+    "configuration": "2021+",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

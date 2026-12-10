@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "EV-CADBench structured CAD JSON 3.0 - controlled extended features",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "target",
+        "task_type",
+        "units",
+        "parts",
+        "joints",
+        "unknowns"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "evcad-3.0"
+        },
+        "target": {
+          "const": "3d"
+        },
+        "task_type": {
+          "enum": [
+            "F-3D",
+            "R-3D"
+          ]
+        },
+        "units": {
+          "enum": [
+            "mm",
+            "normalized"
+          ]
+        },
+        "parts": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "features",
+              "pose"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "features": {
+                "type": "array",
+                "minItems": 1,
+                "maxItems": 80,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "id",
+                    "op",
+                    "params"
+                  ],
+                  "properties": {
+                    "id": {
+                      "type": "string",
+                      "minLength": 1,
+                      "maxLength": 64
+                    },
+                    "op": {
+                      "enum": [
+                        "extrude_polygon",
+                        "revolve_profile",
+                        "loft_polygons",
+                        "base_box",
+                        "base_cylinder",
+                        "union_box",
+                        "union_cylinder",
+                        "cut_box",
+                        "cut_cylinder",
+                        "cut_slot",
+                        "fillet_edges",
+                        "chamfer_edges"
+                      ]
+                    },
+                    "params": {
+                      "type": "object",
+                      "maxProperties": 12
+                    }
+                  }
+                }
+              },
+              "pose": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "translation",
+                  "rotation_deg_xyz"
+                ],
+                "properties": {
+                  "translation": {
+                    "$ref": "#/$defs/vec3"
+                  },
+                  "rotation_deg_xyz": {
+                    "$ref": "#/$defs/vec3"
+                  }
+                }
+              }
+            }
+          }
+        },
+        "joints": {
+          "type": "array",
+          "maxItems": 64,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "id",
+              "type",
+              "reference_part",
+              "moving_part",
+              "origin",
+              "axis"
+            ],
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 64
+              },
+              "type": {
+                "enum": [
+                  "fixed",
+                  "revolute",
+                  "prismatic"
+                ]
+              },
+              "reference_part": {
+                "type": "string"
+              },
+              "moving_part": {
+                "type": "string"
+              },
+              "origin": {
+                "$ref": "#/$defs/vec3"
+              },
+              "axis": {
+                "$ref": "#/$defs/vec3"
+              }
+            }
+          }
+        },
+        "unknowns": {
+          "type": "array",
+          "maxItems": 128,
+          "items": {
+            "type": "string",
+            "maxLength": 128
+          }
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "schema_version",
+        "target",
+        "task_type",
+        "units",
+        "views",
+        "annotations",
+        "unknowns"
+      ],
+      "properties": {
+        "schema_version": {
+          "const": "evcad-3.0"
+        },
+        "target": {
+          "const": "2d"
+        },
+        "task_type": {
+          "enum": [
+            "F-2D",
+            "R-2D"
+          ]
+        },
+        "units": {
+          "enum": [
+            "mm",
+            "normalized"
+          ]
+        },
+        "views": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "top",
+            "front",
+            "right"
+          ],
+          "properties": {
+            "top": {
+              "type": "array",
+              "maxItems": 500,
+              "items": {
+                "type": "object"
+              }
+            },
+            "front": {
+              "type": "array",
+              "maxItems": 500,
+              "items": {
+                "type": "object"
+              }
+            },
+            "right": {
+              "type": "array",
+              "maxItems": 500,
+              "items": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "annotations": {
+          "type": "array",
+          "maxItems": 200,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "key",
+              "value"
+            ],
+            "properties": {
+              "key": {
+                "type": "string"
+              },
+              "value": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "unknowns": {
+          "type": "array",
+          "maxItems": 128,
+          "items": {
+            "type": "string",
+            "maxLength": 128
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "vec3": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {
+        "type": "number",
+        "minimum": -100000,
+        "maximum": 100000
+      }
+    }
+  }
+}

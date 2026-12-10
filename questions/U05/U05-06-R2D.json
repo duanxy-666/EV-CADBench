@@ -1,0 +1,50 @@
+{
+  "id": "U05-06-R2D",
+  "unit": "U05",
+  "component_id": "U05-06",
+  "task_type": "R-2D",
+  "target": "2d",
+  "title": "大众 ID.4 后轮轴承座｜照片逆向二维",
+  "difficulty": "L4",
+  "question_text": "【U05 单元｜R-2D】目标零件：大众 ID.4 后轮轴承座。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：轮端构件的轴向前后两面、上下连接耳和卡钳接口局部。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。观察重点：后轮轴承座的承载耳和轴承压装台阶。请从照片重建 TOP、FRONT、RIGHT 三个正交投影的 CAD JSON，还原可见轮廓、孔系和基准关系，尤其要确认：后悬架安装接口与轮毂中心轴。对于后侧凹腔、曲面厚度变化和安装台阶，若照片无从确定具体形状或尺寸，请在 unknowns 中标记，而不是照搬其他车型的结构。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "轮端构件的轴向前后两面、上下连接耳和卡钳接口局部"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "normalized",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2"
+    ],
+    "critical_interface": "后悬架安装接口与轮毂中心轴",
+    "functional_rule": "轴承支承与各连杆的安装方向不能任意互换",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "VW_ID4_CHASSIS",
+    "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/well-balanced-and-sporty-at-the-same-time-the-new-id4-chassis-6618",
+    "source_evidence_level": "architecture_derived",
+    "vehicle": "ID.4",
+    "configuration": "2021+",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

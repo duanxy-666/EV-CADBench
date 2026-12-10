@@ -1,0 +1,50 @@
+{
+  "id": "U03-06-R2D",
+  "unit": "U03",
+  "component_id": "U03-06",
+  "task_type": "R-2D",
+  "target": "2d",
+  "title": "特斯拉 Cybertruck 前转向机内拉杆｜照片逆向二维",
+  "difficulty": "L3",
+  "question_text": "【U03 单元｜R-2D】目标零件：特斯拉 Cybertruck 前转向机内拉杆。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：转向器或转向连杆的前后面、两端视角及电机或球头接头特写。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。观察重点：前转向机内拉杆的细长杆体及球铰端。请从照片重建 TOP、FRONT、RIGHT 三个正交投影的 CAD JSON，还原可见轮廓、孔系和基准关系，尤其要确认：内球铰中心、螺纹输出端与轴线。对于球窝内部不直接观察，锁紧螺母局部遮挡，若照片无从确定具体形状或尺寸，请在 unknowns 中标记，而不是照搬其他车型的结构。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "转向器或转向连杆的前后面、两端视角及电机或球头接头特写"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "normalized",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2"
+    ],
+    "critical_interface": "内球铰中心、螺纹输出端与轴线",
+    "functional_rule": "轴向长度和球铰转动功能要同时满足",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "TESLA_CYBER",
+    "source_url": "https://service.tesla.com/docs/Cybertruck/ServiceManual/en-us/",
+    "source_evidence_level": "named_part",
+    "vehicle": "Cybertruck",
+    "configuration": "量产版",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "U01-06-R2D",
+  "unit": "U01",
+  "component_id": "U01-06",
+  "task_type": "R-2D",
+  "target": "2d",
+  "title": "特斯拉 Model 3 后副车架剪切加强板｜照片逆向二维",
+  "difficulty": "L3",
+  "question_text": "【U01 单元｜R-2D】目标零件：特斯拉 Model 3 后副车架剪切加强板。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：实物的顶面、底面、侧面及连接座局部照片，确保能看到筋板与腔口。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。观察重点：后副车架剪切加强板的弯折边和异形孔系。请从照片重建 TOP、FRONT、RIGHT 三个正交投影的 CAD JSON，还原可见轮廓、孔系和基准关系，尤其要确认：左右副车架连接孔与接触面的相对定位。对于沿边缘的翻边、长孔和板材局部加强，若照片无从确定具体形状或尺寸，请在 unknowns 中标记，而不是照搬其他车型的结构。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "实物的顶面、底面、侧面及连接座局部照片，确保能看到筋板与腔口"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "normalized",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2"
+    ],
+    "critical_interface": "左右副车架连接孔与接触面的相对定位",
+    "functional_rule": "连接孔和剪切传力通道必须连续，不把平面板当作最终结构",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "TESLA_M3_24",
+    "source_url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/",
+    "source_evidence_level": "named_part",
+    "vehicle": "Model 3",
+    "configuration": "2024+",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

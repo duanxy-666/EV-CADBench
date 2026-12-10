@@ -1,0 +1,50 @@
+{
+  "id": "U04-06-R2D",
+  "unit": "U04",
+  "component_id": "U04-06",
+  "task_type": "R-2D",
+  "target": "2d",
+  "title": "现代 IONIQ 5 前通风制动盘｜照片逆向二维",
+  "difficulty": "L3",
+  "question_text": "【U04 单元｜R-2D】目标零件：现代 IONIQ 5 前通风制动盘。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：卡钳或摩擦零件的内外侧、端面、制动盘通过区及安装孔特写。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。观察重点：前通风制动盘的摩擦环和轮毂连接帽。请从照片重建 TOP、FRONT、RIGHT 三个正交投影的 CAD JSON，还原可见轮廓、孔系和基准关系，尤其要确认：中心孔、盘帽高度及等分紧固孔。对于盘内通风通道与摩擦环内侧曲面，若照片无从确定具体形状或尺寸，请在 unknowns 中标记，而不是照搬其他车型的结构。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "卡钳或摩擦零件的内外侧、端面、制动盘通过区及安装孔特写"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "normalized",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2"
+    ],
+    "critical_interface": "中心孔、盘帽高度及等分紧固孔",
+    "functional_rule": "内侧通风面开放且不与轮毂装配面相交",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "HYUNDAI_IONIQ5",
+    "source_url": "https://www.hyundai.com/content/dam/hyundai/au/en/models/ioniq5/images/IONIQ5_SpecTable_Sept_2021.pdf",
+    "source_evidence_level": "named_part",
+    "vehicle": "IONIQ 5",
+    "configuration": "2021款澳大利亚规格",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

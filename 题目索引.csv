@@ -1,0 +1,193 @@
+﻿单元,单元名称,题号,题型,难度,题目,车型,厂商,量产部件证据,模型输出,评分状态,文件
+U01,底盘结构与承载连接,U01-01-F2D,F-2D,L4,蔚来 ET5 空心铝压铸副车架｜正向二维设计,ET5,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U01/U01-01-F2D.json
+U01,底盘结构与承载连接,U01-01-F3D,F-3D,L4,蔚来 ET5 空心铝压铸副车架｜正向三维设计,ET5,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U01/U01-01-F3D.json
+U01,底盘结构与承载连接,U01-01-R2D,R-2D,L4,蔚来 ET5 空心铝压铸副车架｜照片逆向二维,ET5,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U01/U01-01-R2D.json
+U01,底盘结构与承载连接,U01-01-R3D,R-3D,L4,蔚来 ET5 空心铝压铸副车架｜照片逆向三维,ET5,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U01/U01-01-R3D.json
+U01,底盘结构与承载连接,U01-02-F2D,F-2D,L4,小鹏 P7+ 前部一体压铸下车体结构件｜正向二维设计,P7+,XPENG,architecture_derived,CAD JSON,仅工程预评分,questions/U01/U01-02-F2D.json
+U01,底盘结构与承载连接,U01-02-F3D,F-3D,L4,小鹏 P7+ 前部一体压铸下车体结构件｜正向三维设计,P7+,XPENG,architecture_derived,CAD JSON,仅工程预评分,questions/U01/U01-02-F3D.json
+U01,底盘结构与承载连接,U01-02-R2D,R-2D,L4,小鹏 P7+ 前部一体压铸下车体结构件｜照片逆向二维,P7+,XPENG,architecture_derived,CAD JSON,待照片/CAD金标,questions/U01/U01-02-R2D.json
+U01,底盘结构与承载连接,U01-02-R3D,R-3D,L4,小鹏 P7+ 前部一体压铸下车体结构件｜照片逆向三维,P7+,XPENG,architecture_derived,CAD JSON,待照片/CAD金标,questions/U01/U01-02-R3D.json
+U01,底盘结构与承载连接,U01-03-F2D,F-2D,L4,小鹏 P7+ 后部一体压铸下车体结构件｜正向二维设计,P7+,XPENG,architecture_derived,CAD JSON,仅工程预评分,questions/U01/U01-03-F2D.json
+U01,底盘结构与承载连接,U01-03-F3D,F-3D,L4,小鹏 P7+ 后部一体压铸下车体结构件｜正向三维设计,P7+,XPENG,architecture_derived,CAD JSON,仅工程预评分,questions/U01/U01-03-F3D.json
+U01,底盘结构与承载连接,U01-03-R2D,R-2D,L4,小鹏 P7+ 后部一体压铸下车体结构件｜照片逆向二维,P7+,XPENG,architecture_derived,CAD JSON,待照片/CAD金标,questions/U01/U01-03-R2D.json
+U01,底盘结构与承载连接,U01-03-R3D,R-3D,L4,小鹏 P7+ 后部一体压铸下车体结构件｜照片逆向三维,P7+,XPENG,architecture_derived,CAD JSON,待照片/CAD金标,questions/U01/U01-03-R3D.json
+U01,底盘结构与承载连接,U01-04-F2D,F-2D,L4,大众 ID.4 后悬架副车架｜正向二维设计,ID.4,Volkswagen,named_assembly,CAD JSON,仅工程预评分,questions/U01/U01-04-F2D.json
+U01,底盘结构与承载连接,U01-04-F3D,F-3D,L4,大众 ID.4 后悬架副车架｜正向三维设计,ID.4,Volkswagen,named_assembly,CAD JSON,仅工程预评分,questions/U01/U01-04-F3D.json
+U01,底盘结构与承载连接,U01-04-R2D,R-2D,L4,大众 ID.4 后悬架副车架｜照片逆向二维,ID.4,Volkswagen,named_assembly,CAD JSON,待照片/CAD金标,questions/U01/U01-04-R2D.json
+U01,底盘结构与承载连接,U01-04-R3D,R-3D,L4,大众 ID.4 后悬架副车架｜照片逆向三维,ID.4,Volkswagen,named_assembly,CAD JSON,待照片/CAD金标,questions/U01/U01-04-R3D.json
+U01,底盘结构与承载连接,U01-05-F2D,F-2D,L4,特斯拉 Model 3 前副车架｜正向二维设计,Model 3,Tesla,named_assembly,CAD JSON,仅工程预评分,questions/U01/U01-05-F2D.json
+U01,底盘结构与承载连接,U01-05-F3D,F-3D,L4,特斯拉 Model 3 前副车架｜正向三维设计,Model 3,Tesla,named_assembly,CAD JSON,仅工程预评分,questions/U01/U01-05-F3D.json
+U01,底盘结构与承载连接,U01-05-R2D,R-2D,L4,特斯拉 Model 3 前副车架｜照片逆向二维,Model 3,Tesla,named_assembly,CAD JSON,待照片/CAD金标,questions/U01/U01-05-R2D.json
+U01,底盘结构与承载连接,U01-05-R3D,R-3D,L4,特斯拉 Model 3 前副车架｜照片逆向三维,Model 3,Tesla,named_assembly,CAD JSON,待照片/CAD金标,questions/U01/U01-05-R3D.json
+U01,底盘结构与承载连接,U01-06-F2D,F-2D,L3,特斯拉 Model 3 后副车架剪切加强板｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U01/U01-06-F2D.json
+U01,底盘结构与承载连接,U01-06-F3D,F-3D,L3,特斯拉 Model 3 后副车架剪切加强板｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U01/U01-06-F3D.json
+U01,底盘结构与承载连接,U01-06-R2D,R-2D,L3,特斯拉 Model 3 后副车架剪切加强板｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U01/U01-06-R2D.json
+U01,底盘结构与承载连接,U01-06-R3D,R-3D,L3,特斯拉 Model 3 后副车架剪切加强板｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U01/U01-06-R3D.json
+U02,悬架导向与减振,U02-01-F2D,F-2D,L3,比亚迪海豹前悬架上叉臂｜正向二维设计,SEAL,BYD,architecture_derived,CAD JSON,仅工程预评分,questions/U02/U02-01-F2D.json
+U02,悬架导向与减振,U02-01-F3D,F-3D,L3,比亚迪海豹前悬架上叉臂｜正向三维设计,SEAL,BYD,architecture_derived,CAD JSON,仅工程预评分,questions/U02/U02-01-F3D.json
+U02,悬架导向与减振,U02-01-R2D,R-2D,L3,比亚迪海豹前悬架上叉臂｜照片逆向二维,SEAL,BYD,architecture_derived,CAD JSON,待照片/CAD金标,questions/U02/U02-01-R2D.json
+U02,悬架导向与减振,U02-01-R3D,R-3D,L3,比亚迪海豹前悬架上叉臂｜照片逆向三维,SEAL,BYD,architecture_derived,CAD JSON,待照片/CAD金标,questions/U02/U02-01-R3D.json
+U02,悬架导向与减振,U02-02-F2D,F-2D,L4,比亚迪海豹前悬架下叉臂｜正向二维设计,SEAL,BYD,architecture_derived,CAD JSON,仅工程预评分,questions/U02/U02-02-F2D.json
+U02,悬架导向与减振,U02-02-F3D,F-3D,L4,比亚迪海豹前悬架下叉臂｜正向三维设计,SEAL,BYD,architecture_derived,CAD JSON,仅工程预评分,questions/U02/U02-02-F3D.json
+U02,悬架导向与减振,U02-02-R2D,R-2D,L4,比亚迪海豹前悬架下叉臂｜照片逆向二维,SEAL,BYD,architecture_derived,CAD JSON,待照片/CAD金标,questions/U02/U02-02-R2D.json
+U02,悬架导向与减振,U02-02-R3D,R-3D,L4,比亚迪海豹前悬架下叉臂｜照片逆向三维,SEAL,BYD,architecture_derived,CAD JSON,待照片/CAD金标,questions/U02/U02-02-R3D.json
+U02,悬架导向与减振,U02-03-F2D,F-2D,L4,小米 YU7 双腔空气弹簧｜正向二维设计,YU7,Xiaomi,named_part,CAD JSON,仅工程预评分,questions/U02/U02-03-F2D.json
+U02,悬架导向与减振,U02-03-F3D,F-3D,L4,小米 YU7 双腔空气弹簧｜正向三维设计,YU7,Xiaomi,named_part,CAD JSON,仅工程预评分,questions/U02/U02-03-F3D.json
+U02,悬架导向与减振,U02-03-R2D,R-2D,L4,小米 YU7 双腔空气弹簧｜照片逆向二维,YU7,Xiaomi,named_part,CAD JSON,待照片/CAD金标,questions/U02/U02-03-R2D.json
+U02,悬架导向与减振,U02-03-R3D,R-3D,L4,小米 YU7 双腔空气弹簧｜照片逆向三维,YU7,Xiaomi,named_part,CAD JSON,待照片/CAD金标,questions/U02/U02-03-R3D.json
+U02,悬架导向与减振,U02-04-F2D,F-2D,L4,蔚来 ET5 前螺旋弹簧减振器总成｜正向二维设计,ET5,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U02/U02-04-F2D.json
+U02,悬架导向与减振,U02-04-F3D,F-3D,L4,蔚来 ET5 前螺旋弹簧减振器总成｜正向三维设计,ET5,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U02/U02-04-F3D.json
+U02,悬架导向与减振,U02-04-R2D,R-2D,L4,蔚来 ET5 前螺旋弹簧减振器总成｜照片逆向二维,ET5,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U02/U02-04-R2D.json
+U02,悬架导向与减振,U02-04-R3D,R-3D,L4,蔚来 ET5 前螺旋弹簧减振器总成｜照片逆向三维,ET5,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U02/U02-04-R3D.json
+U02,悬架导向与减振,U02-05-F2D,F-2D,L3,小鹏 G6 SACHS 多阀减振器｜正向二维设计,G6,XPENG,named_part,CAD JSON,仅工程预评分,questions/U02/U02-05-F2D.json
+U02,悬架导向与减振,U02-05-F3D,F-3D,L3,小鹏 G6 SACHS 多阀减振器｜正向三维设计,G6,XPENG,named_part,CAD JSON,仅工程预评分,questions/U02/U02-05-F3D.json
+U02,悬架导向与减振,U02-05-R2D,R-2D,L3,小鹏 G6 SACHS 多阀减振器｜照片逆向二维,G6,XPENG,named_part,CAD JSON,待照片/CAD金标,questions/U02/U02-05-R2D.json
+U02,悬架导向与减振,U02-05-R3D,R-3D,L3,小鹏 G6 SACHS 多阀减振器｜照片逆向三维,G6,XPENG,named_part,CAD JSON,待照片/CAD金标,questions/U02/U02-05-R3D.json
+U02,悬架导向与减振,U02-06-F2D,F-2D,L3,特斯拉 Model 3 后束角连杆｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U02/U02-06-F2D.json
+U02,悬架导向与减振,U02-06-F3D,F-3D,L3,特斯拉 Model 3 后束角连杆｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U02/U02-06-F3D.json
+U02,悬架导向与减振,U02-06-R2D,R-2D,L3,特斯拉 Model 3 后束角连杆｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U02/U02-06-R2D.json
+U02,悬架导向与减振,U02-06-R3D,R-3D,L3,特斯拉 Model 3 后束角连杆｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U02/U02-06-R3D.json
+U03,转向传动与执行,U03-01-F2D,F-2D,L4,特斯拉 Model 3 电动转向器｜正向二维设计,Model 3,Tesla,named_assembly,CAD JSON,仅工程预评分,questions/U03/U03-01-F2D.json
+U03,转向传动与执行,U03-01-F3D,F-3D,L4,特斯拉 Model 3 电动转向器｜正向三维设计,Model 3,Tesla,named_assembly,CAD JSON,仅工程预评分,questions/U03/U03-01-F3D.json
+U03,转向传动与执行,U03-01-R2D,R-2D,L4,特斯拉 Model 3 电动转向器｜照片逆向二维,Model 3,Tesla,named_assembly,CAD JSON,待照片/CAD金标,questions/U03/U03-01-R2D.json
+U03,转向传动与执行,U03-01-R3D,R-3D,L4,特斯拉 Model 3 电动转向器｜照片逆向三维,Model 3,Tesla,named_assembly,CAD JSON,待照片/CAD金标,questions/U03/U03-01-R3D.json
+U03,转向传动与执行,U03-02-F2D,F-2D,L3,特斯拉 Model 3 转向外拉杆球头｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U03/U03-02-F2D.json
+U03,转向传动与执行,U03-02-F3D,F-3D,L3,特斯拉 Model 3 转向外拉杆球头｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U03/U03-02-F3D.json
+U03,转向传动与执行,U03-02-R2D,R-2D,L3,特斯拉 Model 3 转向外拉杆球头｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U03/U03-02-R2D.json
+U03,转向传动与执行,U03-02-R3D,R-3D,L3,特斯拉 Model 3 转向外拉杆球头｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U03/U03-02-R3D.json
+U03,转向传动与执行,U03-03-F2D,F-2D,L4,蔚来 ET5 左舵转向器｜正向二维设计,ET5,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U03/U03-03-F2D.json
+U03,转向传动与执行,U03-03-F3D,F-3D,L4,蔚来 ET5 左舵转向器｜正向三维设计,ET5,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U03/U03-03-F3D.json
+U03,转向传动与执行,U03-03-R2D,R-2D,L4,蔚来 ET5 左舵转向器｜照片逆向二维,ET5,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U03/U03-03-R2D.json
+U03,转向传动与执行,U03-03-R3D,R-3D,L4,蔚来 ET5 左舵转向器｜照片逆向三维,ET5,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U03/U03-03-R3D.json
+U03,转向传动与执行,U03-04-F2D,F-2D,L4,现代 IONIQ 5 齿条式电动助力转向器｜正向二维设计,IONIQ 5,Hyundai,named_assembly,CAD JSON,仅工程预评分,questions/U03/U03-04-F2D.json
+U03,转向传动与执行,U03-04-F3D,F-3D,L4,现代 IONIQ 5 齿条式电动助力转向器｜正向三维设计,IONIQ 5,Hyundai,named_assembly,CAD JSON,仅工程预评分,questions/U03/U03-04-F3D.json
+U03,转向传动与执行,U03-04-R2D,R-2D,L4,现代 IONIQ 5 齿条式电动助力转向器｜照片逆向二维,IONIQ 5,Hyundai,named_assembly,CAD JSON,待照片/CAD金标,questions/U03/U03-04-R2D.json
+U03,转向传动与执行,U03-04-R3D,R-3D,L4,现代 IONIQ 5 齿条式电动助力转向器｜照片逆向三维,IONIQ 5,Hyundai,named_assembly,CAD JSON,待照片/CAD金标,questions/U03/U03-04-R3D.json
+U03,转向传动与执行,U03-05-F2D,F-2D,L4,奔驰 EQS 后桥转向执行机构｜正向二维设计,EQS,Mercedes-Benz,architecture_derived,CAD JSON,仅工程预评分,questions/U03/U03-05-F2D.json
+U03,转向传动与执行,U03-05-F3D,F-3D,L4,奔驰 EQS 后桥转向执行机构｜正向三维设计,EQS,Mercedes-Benz,architecture_derived,CAD JSON,仅工程预评分,questions/U03/U03-05-F3D.json
+U03,转向传动与执行,U03-05-R2D,R-2D,L4,奔驰 EQS 后桥转向执行机构｜照片逆向二维,EQS,Mercedes-Benz,architecture_derived,CAD JSON,待照片/CAD金标,questions/U03/U03-05-R2D.json
+U03,转向传动与执行,U03-05-R3D,R-3D,L4,奔驰 EQS 后桥转向执行机构｜照片逆向三维,EQS,Mercedes-Benz,architecture_derived,CAD JSON,待照片/CAD金标,questions/U03/U03-05-R3D.json
+U03,转向传动与执行,U03-06-F2D,F-2D,L3,特斯拉 Cybertruck 前转向机内拉杆｜正向二维设计,Cybertruck,Tesla,named_part,CAD JSON,仅工程预评分,questions/U03/U03-06-F2D.json
+U03,转向传动与执行,U03-06-F3D,F-3D,L3,特斯拉 Cybertruck 前转向机内拉杆｜正向三维设计,Cybertruck,Tesla,named_part,CAD JSON,仅工程预评分,questions/U03/U03-06-F3D.json
+U03,转向传动与执行,U03-06-R2D,R-2D,L3,特斯拉 Cybertruck 前转向机内拉杆｜照片逆向二维,Cybertruck,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U03/U03-06-R2D.json
+U03,转向传动与执行,U03-06-R3D,R-3D,L3,特斯拉 Cybertruck 前转向机内拉杆｜照片逆向三维,Cybertruck,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U03/U03-06-R3D.json
+U04,行车与驻车制动,U04-01-F2D,F-2D,L4,蔚来 ET5 前四活塞固定制动钳｜正向二维设计,ET5,NIO,named_part,CAD JSON,仅工程预评分,questions/U04/U04-01-F2D.json
+U04,行车与驻车制动,U04-01-F3D,F-3D,L4,蔚来 ET5 前四活塞固定制动钳｜正向三维设计,ET5,NIO,named_part,CAD JSON,仅工程预评分,questions/U04/U04-01-F3D.json
+U04,行车与驻车制动,U04-01-R2D,R-2D,L4,蔚来 ET5 前四活塞固定制动钳｜照片逆向二维,ET5,NIO,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-01-R2D.json
+U04,行车与驻车制动,U04-01-R3D,R-3D,L4,蔚来 ET5 前四活塞固定制动钳｜照片逆向三维,ET5,NIO,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-01-R3D.json
+U04,行车与驻车制动,U04-02-F2D,F-2D,L4,小米 YU7 Brembo 四活塞固定制动钳｜正向二维设计,YU7,Xiaomi,named_part,CAD JSON,仅工程预评分,questions/U04/U04-02-F2D.json
+U04,行车与驻车制动,U04-02-F3D,F-3D,L4,小米 YU7 Brembo 四活塞固定制动钳｜正向三维设计,YU7,Xiaomi,named_part,CAD JSON,仅工程预评分,questions/U04/U04-02-F3D.json
+U04,行车与驻车制动,U04-02-R2D,R-2D,L4,小米 YU7 Brembo 四活塞固定制动钳｜照片逆向二维,YU7,Xiaomi,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-02-R2D.json
+U04,行车与驻车制动,U04-02-R3D,R-3D,L4,小米 YU7 Brembo 四活塞固定制动钳｜照片逆向三维,YU7,Xiaomi,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-02-R3D.json
+U04,行车与驻车制动,U04-03-F2D,F-2D,L3,大众 ID.4 后轮制动鼓｜正向二维设计,ID.4 Pro 4MOTION,Volkswagen,named_part,CAD JSON,仅工程预评分,questions/U04/U04-03-F2D.json
+U04,行车与驻车制动,U04-03-F3D,F-3D,L3,大众 ID.4 后轮制动鼓｜正向三维设计,ID.4 Pro 4MOTION,Volkswagen,named_part,CAD JSON,仅工程预评分,questions/U04/U04-03-F3D.json
+U04,行车与驻车制动,U04-03-R2D,R-2D,L3,大众 ID.4 后轮制动鼓｜照片逆向二维,ID.4 Pro 4MOTION,Volkswagen,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-03-R2D.json
+U04,行车与驻车制动,U04-03-R3D,R-3D,L3,大众 ID.4 后轮制动鼓｜照片逆向三维,ID.4 Pro 4MOTION,Volkswagen,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-03-R3D.json
+U04,行车与驻车制动,U04-04-F2D,F-2D,L3,小鹏 G6 前通风制动盘｜正向二维设计,G6,XPENG,named_part,CAD JSON,仅工程预评分,questions/U04/U04-04-F2D.json
+U04,行车与驻车制动,U04-04-F3D,F-3D,L3,小鹏 G6 前通风制动盘｜正向三维设计,G6,XPENG,named_part,CAD JSON,仅工程预评分,questions/U04/U04-04-F3D.json
+U04,行车与驻车制动,U04-04-R2D,R-2D,L3,小鹏 G6 前通风制动盘｜照片逆向二维,G6,XPENG,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-04-R2D.json
+U04,行车与驻车制动,U04-04-R3D,R-3D,L3,小鹏 G6 前通风制动盘｜照片逆向三维,G6,XPENG,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-04-R3D.json
+U04,行车与驻车制动,U04-05-F2D,F-2D,L3,特斯拉 Model 3 后卡钳驻车制动电机｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U04/U04-05-F2D.json
+U04,行车与驻车制动,U04-05-F3D,F-3D,L3,特斯拉 Model 3 后卡钳驻车制动电机｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U04/U04-05-F3D.json
+U04,行车与驻车制动,U04-05-R2D,R-2D,L3,特斯拉 Model 3 后卡钳驻车制动电机｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-05-R2D.json
+U04,行车与驻车制动,U04-05-R3D,R-3D,L3,特斯拉 Model 3 后卡钳驻车制动电机｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-05-R3D.json
+U04,行车与驻车制动,U04-06-F2D,F-2D,L3,现代 IONIQ 5 前通风制动盘｜正向二维设计,IONIQ 5,Hyundai,named_part,CAD JSON,仅工程预评分,questions/U04/U04-06-F2D.json
+U04,行车与驻车制动,U04-06-F3D,F-3D,L3,现代 IONIQ 5 前通风制动盘｜正向三维设计,IONIQ 5,Hyundai,named_part,CAD JSON,仅工程预评分,questions/U04/U04-06-F3D.json
+U04,行车与驻车制动,U04-06-R2D,R-2D,L3,现代 IONIQ 5 前通风制动盘｜照片逆向二维,IONIQ 5,Hyundai,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-06-R2D.json
+U04,行车与驻车制动,U04-06-R3D,R-3D,L3,现代 IONIQ 5 前通风制动盘｜照片逆向三维,IONIQ 5,Hyundai,named_part,CAD JSON,待照片/CAD金标,questions/U04/U04-06-R3D.json
+U05,轮端支承与轮毂,U05-01-F2D,F-2D,L4,特斯拉 Model 3 前转向节｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U05/U05-01-F2D.json
+U05,轮端支承与轮毂,U05-01-F3D,F-3D,L4,特斯拉 Model 3 前转向节｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U05/U05-01-F3D.json
+U05,轮端支承与轮毂,U05-01-R2D,R-2D,L4,特斯拉 Model 3 前转向节｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U05/U05-01-R2D.json
+U05,轮端支承与轮毂,U05-01-R3D,R-3D,L4,特斯拉 Model 3 前转向节｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U05/U05-01-R3D.json
+U05,轮端支承与轮毂,U05-02-F2D,F-2D,L3,特斯拉 Model 3 后轮毂轴承单元｜正向二维设计,Model 3,Tesla,named_assembly,CAD JSON,仅工程预评分,questions/U05/U05-02-F2D.json
+U05,轮端支承与轮毂,U05-02-F3D,F-3D,L3,特斯拉 Model 3 后轮毂轴承单元｜正向三维设计,Model 3,Tesla,named_assembly,CAD JSON,仅工程预评分,questions/U05/U05-02-F3D.json
+U05,轮端支承与轮毂,U05-02-R2D,R-2D,L3,特斯拉 Model 3 后轮毂轴承单元｜照片逆向二维,Model 3,Tesla,named_assembly,CAD JSON,待照片/CAD金标,questions/U05/U05-02-R2D.json
+U05,轮端支承与轮毂,U05-02-R3D,R-3D,L3,特斯拉 Model 3 后轮毂轴承单元｜照片逆向三维,Model 3,Tesla,named_assembly,CAD JSON,待照片/CAD金标,questions/U05/U05-02-R3D.json
+U05,轮端支承与轮毂,U05-03-F2D,F-2D,L4,蔚来 ET5 轮端转向节总成｜正向二维设计,ET5,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U05/U05-03-F2D.json
+U05,轮端支承与轮毂,U05-03-F3D,F-3D,L4,蔚来 ET5 轮端转向节总成｜正向三维设计,ET5,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U05/U05-03-F3D.json
+U05,轮端支承与轮毂,U05-03-R2D,R-2D,L4,蔚来 ET5 轮端转向节总成｜照片逆向二维,ET5,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U05/U05-03-R2D.json
+U05,轮端支承与轮毂,U05-03-R3D,R-3D,L4,蔚来 ET5 轮端转向节总成｜照片逆向三维,ET5,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U05/U05-03-R3D.json
+U05,轮端支承与轮毂,U05-04-F2D,F-2D,L4,现代 IONIQ 5 集成驱动轴轮端轴承连接件｜正向二维设计,IONIQ 5 / E-GMP,Hyundai,architecture_derived,CAD JSON,仅工程预评分,questions/U05/U05-04-F2D.json
+U05,轮端支承与轮毂,U05-04-F3D,F-3D,L4,现代 IONIQ 5 集成驱动轴轮端轴承连接件｜正向三维设计,IONIQ 5 / E-GMP,Hyundai,architecture_derived,CAD JSON,仅工程预评分,questions/U05/U05-04-F3D.json
+U05,轮端支承与轮毂,U05-04-R2D,R-2D,L4,现代 IONIQ 5 集成驱动轴轮端轴承连接件｜照片逆向二维,IONIQ 5 / E-GMP,Hyundai,architecture_derived,CAD JSON,待照片/CAD金标,questions/U05/U05-04-R2D.json
+U05,轮端支承与轮毂,U05-04-R3D,R-3D,L4,现代 IONIQ 5 集成驱动轴轮端轴承连接件｜照片逆向三维,IONIQ 5 / E-GMP,Hyundai,architecture_derived,CAD JSON,待照片/CAD金标,questions/U05/U05-04-R3D.json
+U05,轮端支承与轮毂,U05-05-F2D,F-2D,L3,特斯拉 Model 3 前轮毂总成｜正向二维设计,Model 3,Tesla,named_assembly,CAD JSON,仅工程预评分,questions/U05/U05-05-F2D.json
+U05,轮端支承与轮毂,U05-05-F3D,F-3D,L3,特斯拉 Model 3 前轮毂总成｜正向三维设计,Model 3,Tesla,named_assembly,CAD JSON,仅工程预评分,questions/U05/U05-05-F3D.json
+U05,轮端支承与轮毂,U05-05-R2D,R-2D,L3,特斯拉 Model 3 前轮毂总成｜照片逆向二维,Model 3,Tesla,named_assembly,CAD JSON,待照片/CAD金标,questions/U05/U05-05-R2D.json
+U05,轮端支承与轮毂,U05-05-R3D,R-3D,L3,特斯拉 Model 3 前轮毂总成｜照片逆向三维,Model 3,Tesla,named_assembly,CAD JSON,待照片/CAD金标,questions/U05/U05-05-R3D.json
+U05,轮端支承与轮毂,U05-06-F2D,F-2D,L4,大众 ID.4 后轮轴承座｜正向二维设计,ID.4,Volkswagen,architecture_derived,CAD JSON,仅工程预评分,questions/U05/U05-06-F2D.json
+U05,轮端支承与轮毂,U05-06-F3D,F-3D,L4,大众 ID.4 后轮轴承座｜正向三维设计,ID.4,Volkswagen,architecture_derived,CAD JSON,仅工程预评分,questions/U05/U05-06-F3D.json
+U05,轮端支承与轮毂,U05-06-R2D,R-2D,L4,大众 ID.4 后轮轴承座｜照片逆向二维,ID.4,Volkswagen,architecture_derived,CAD JSON,待照片/CAD金标,questions/U05/U05-06-R2D.json
+U05,轮端支承与轮毂,U05-06-R3D,R-3D,L4,大众 ID.4 后轮轴承座｜照片逆向三维,ID.4,Volkswagen,architecture_derived,CAD JSON,待照片/CAD金标,questions/U05/U05-06-R3D.json
+U06,电驱输出与传动连接,U06-01-F2D,F-2D,L4,特斯拉 Model 3 前驱动半轴｜正向二维设计,Model 3 Dual Motor,Tesla,named_assembly,CAD JSON,仅工程预评分,questions/U06/U06-01-F2D.json
+U06,电驱输出与传动连接,U06-01-F3D,F-3D,L4,特斯拉 Model 3 前驱动半轴｜正向三维设计,Model 3 Dual Motor,Tesla,named_assembly,CAD JSON,仅工程预评分,questions/U06/U06-01-F3D.json
+U06,电驱输出与传动连接,U06-01-R2D,R-2D,L4,特斯拉 Model 3 前驱动半轴｜照片逆向二维,Model 3 Dual Motor,Tesla,named_assembly,CAD JSON,待照片/CAD金标,questions/U06/U06-01-R2D.json
+U06,电驱输出与传动连接,U06-01-R3D,R-3D,L4,特斯拉 Model 3 前驱动半轴｜照片逆向三维,Model 3 Dual Motor,Tesla,named_assembly,CAD JSON,待照片/CAD金标,questions/U06/U06-01-R3D.json
+U06,电驱输出与传动连接,U06-02-F2D,F-2D,L3,特斯拉 Model 3 后电驱左侧安装支座｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U06/U06-02-F2D.json
+U06,电驱输出与传动连接,U06-02-F3D,F-3D,L3,特斯拉 Model 3 后电驱左侧安装支座｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U06/U06-02-F3D.json
+U06,电驱输出与传动连接,U06-02-R2D,R-2D,L3,特斯拉 Model 3 后电驱左侧安装支座｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U06/U06-02-R2D.json
+U06,电驱输出与传动连接,U06-02-R3D,R-3D,L3,特斯拉 Model 3 后电驱左侧安装支座｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U06/U06-02-R3D.json
+U06,电驱输出与传动连接,U06-03-F2D,F-2D,L4,现代 IONIQ 5 集成式驱动轴总成（IDA）｜正向二维设计,IONIQ 5 / E-GMP,Hyundai,named_assembly,CAD JSON,仅工程预评分,questions/U06/U06-03-F2D.json
+U06,电驱输出与传动连接,U06-03-F3D,F-3D,L4,现代 IONIQ 5 集成式驱动轴总成（IDA）｜正向三维设计,IONIQ 5 / E-GMP,Hyundai,named_assembly,CAD JSON,仅工程预评分,questions/U06/U06-03-F3D.json
+U06,电驱输出与传动连接,U06-03-R2D,R-2D,L4,现代 IONIQ 5 集成式驱动轴总成（IDA）｜照片逆向二维,IONIQ 5 / E-GMP,Hyundai,named_assembly,CAD JSON,待照片/CAD金标,questions/U06/U06-03-R2D.json
+U06,电驱输出与传动连接,U06-03-R3D,R-3D,L4,现代 IONIQ 5 集成式驱动轴总成（IDA）｜照片逆向三维,IONIQ 5 / E-GMP,Hyundai,named_assembly,CAD JSON,待照片/CAD金标,questions/U06/U06-03-R3D.json
+U06,电驱输出与传动连接,U06-04-F2D,F-2D,L4,蔚来 ET5 前电驱系统机械总成｜正向二维设计,ET5 AWD,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U06/U06-04-F2D.json
+U06,电驱输出与传动连接,U06-04-F3D,F-3D,L4,蔚来 ET5 前电驱系统机械总成｜正向三维设计,ET5 AWD,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U06/U06-04-F3D.json
+U06,电驱输出与传动连接,U06-04-R2D,R-2D,L4,蔚来 ET5 前电驱系统机械总成｜照片逆向二维,ET5 AWD,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U06/U06-04-R2D.json
+U06,电驱输出与传动连接,U06-04-R3D,R-3D,L4,蔚来 ET5 前电驱系统机械总成｜照片逆向三维,ET5 AWD,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U06/U06-04-R3D.json
+U06,电驱输出与传动连接,U06-05-F2D,F-2D,L4,蔚来 ET5 后电驱系统机械总成｜正向二维设计,ET5 AWD,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U06/U06-05-F2D.json
+U06,电驱输出与传动连接,U06-05-F3D,F-3D,L4,蔚来 ET5 后电驱系统机械总成｜正向三维设计,ET5 AWD,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U06/U06-05-F3D.json
+U06,电驱输出与传动连接,U06-05-R2D,R-2D,L4,蔚来 ET5 后电驱系统机械总成｜照片逆向二维,ET5 AWD,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U06/U06-05-R2D.json
+U06,电驱输出与传动连接,U06-05-R3D,R-3D,L4,蔚来 ET5 后电驱系统机械总成｜照片逆向三维,ET5 AWD,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U06/U06-05-R3D.json
+U06,电驱输出与传动连接,U06-06-F2D,F-2D,L4,比亚迪海豹八合一电驱传动集成件｜正向二维设计,SEAL,BYD,named_assembly,CAD JSON,仅工程预评分,questions/U06/U06-06-F2D.json
+U06,电驱输出与传动连接,U06-06-F3D,F-3D,L4,比亚迪海豹八合一电驱传动集成件｜正向三维设计,SEAL,BYD,named_assembly,CAD JSON,仅工程预评分,questions/U06/U06-06-F3D.json
+U06,电驱输出与传动连接,U06-06-R2D,R-2D,L4,比亚迪海豹八合一电驱传动集成件｜照片逆向二维,SEAL,BYD,named_assembly,CAD JSON,待照片/CAD金标,questions/U06/U06-06-R2D.json
+U06,电驱输出与传动连接,U06-06-R3D,R-3D,L4,比亚迪海豹八合一电驱传动集成件｜照片逆向三维,SEAL,BYD,named_assembly,CAD JSON,待照片/CAD金标,questions/U06/U06-06-R3D.json
+U07,底盘传感与电控机械件,U07-01-F2D,F-2D,L3,特斯拉 Model 3 前轮速传感器｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U07/U07-01-F2D.json
+U07,底盘传感与电控机械件,U07-01-F3D,F-3D,L3,特斯拉 Model 3 前轮速传感器｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U07/U07-01-F3D.json
+U07,底盘传感与电控机械件,U07-01-R2D,R-2D,L3,特斯拉 Model 3 前轮速传感器｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U07/U07-01-R2D.json
+U07,底盘传感与电控机械件,U07-01-R3D,R-3D,L3,特斯拉 Model 3 前轮速传感器｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U07/U07-01-R3D.json
+U07,底盘传感与电控机械件,U07-02-F2D,F-2D,L3,特斯拉 Model 3 轮胎气压监测传感器｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U07/U07-02-F2D.json
+U07,底盘传感与电控机械件,U07-02-F3D,F-3D,L3,特斯拉 Model 3 轮胎气压监测传感器｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U07/U07-02-F3D.json
+U07,底盘传感与电控机械件,U07-02-R2D,R-2D,L3,特斯拉 Model 3 轮胎气压监测传感器｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U07/U07-02-R2D.json
+U07,底盘传感与电控机械件,U07-02-R3D,R-3D,L3,特斯拉 Model 3 轮胎气压监测传感器｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U07/U07-02-R3D.json
+U07,底盘传感与电控机械件,U07-03-F2D,F-2D,L3,蔚来 ET5 胎压监测模块（DTPMS）｜正向二维设计,ET5,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U07/U07-03-F2D.json
+U07,底盘传感与电控机械件,U07-03-F3D,F-3D,L3,蔚来 ET5 胎压监测模块（DTPMS）｜正向三维设计,ET5,NIO,named_assembly,CAD JSON,仅工程预评分,questions/U07/U07-03-F3D.json
+U07,底盘传感与电控机械件,U07-03-R2D,R-2D,L3,蔚来 ET5 胎压监测模块（DTPMS）｜照片逆向二维,ET5,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U07/U07-03-R2D.json
+U07,底盘传感与电控机械件,U07-03-R3D,R-3D,L3,蔚来 ET5 胎压监测模块（DTPMS）｜照片逆向三维,ET5,NIO,named_assembly,CAD JSON,待照片/CAD金标,questions/U07/U07-03-R3D.json
+U07,底盘传感与电控机械件,U07-04-F2D,F-2D,L3,特斯拉 Model 3 后车身高度传感器｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U07/U07-04-F2D.json
+U07,底盘传感与电控机械件,U07-04-F3D,F-3D,L3,特斯拉 Model 3 后车身高度传感器｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U07/U07-04-F3D.json
+U07,底盘传感与电控机械件,U07-04-R2D,R-2D,L3,特斯拉 Model 3 后车身高度传感器｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U07/U07-04-R2D.json
+U07,底盘传感与电控机械件,U07-04-R3D,R-3D,L3,特斯拉 Model 3 后车身高度传感器｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U07/U07-04-R3D.json
+U07,底盘传感与电控机械件,U07-05-F2D,F-2D,L3,蔚来 ET5 制动控制单元机械壳体｜正向二维设计,ET5,NIO,architecture_derived,CAD JSON,仅工程预评分,questions/U07/U07-05-F2D.json
+U07,底盘传感与电控机械件,U07-05-F3D,F-3D,L3,蔚来 ET5 制动控制单元机械壳体｜正向三维设计,ET5,NIO,architecture_derived,CAD JSON,仅工程预评分,questions/U07/U07-05-F3D.json
+U07,底盘传感与电控机械件,U07-05-R2D,R-2D,L3,蔚来 ET5 制动控制单元机械壳体｜照片逆向二维,ET5,NIO,architecture_derived,CAD JSON,待照片/CAD金标,questions/U07/U07-05-R2D.json
+U07,底盘传感与电控机械件,U07-05-R3D,R-3D,L3,蔚来 ET5 制动控制单元机械壳体｜照片逆向三维,ET5,NIO,architecture_derived,CAD JSON,待照片/CAD金标,questions/U07/U07-05-R3D.json
+U07,底盘传感与电控机械件,U07-06-F2D,F-2D,L3,特斯拉 Model 3 后电子驻车制动线束支架｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U07/U07-06-F2D.json
+U07,底盘传感与电控机械件,U07-06-F3D,F-3D,L3,特斯拉 Model 3 后电子驻车制动线束支架｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U07/U07-06-F3D.json
+U07,底盘传感与电控机械件,U07-06-R2D,R-2D,L3,特斯拉 Model 3 后电子驻车制动线束支架｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U07/U07-06-R2D.json
+U07,底盘传感与电控机械件,U07-06-R3D,R-3D,L3,特斯拉 Model 3 后电子驻车制动线束支架｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U07/U07-06-R3D.json
+U08,动力电池底部结构与防护,U08-01-F2D,F-2D,L4,大众 ID.4 高压电池结构壳体｜正向二维设计,ID.4,Volkswagen,named_assembly,CAD JSON,仅工程预评分,questions/U08/U08-01-F2D.json
+U08,动力电池底部结构与防护,U08-01-F3D,F-3D,L4,大众 ID.4 高压电池结构壳体｜正向三维设计,ID.4,Volkswagen,named_assembly,CAD JSON,仅工程预评分,questions/U08/U08-01-F3D.json
+U08,动力电池底部结构与防护,U08-01-R2D,R-2D,L4,大众 ID.4 高压电池结构壳体｜照片逆向二维,ID.4,Volkswagen,named_assembly,CAD JSON,待照片/CAD金标,questions/U08/U08-01-R2D.json
+U08,动力电池底部结构与防护,U08-01-R3D,R-3D,L4,大众 ID.4 高压电池结构壳体｜照片逆向三维,ID.4,Volkswagen,named_assembly,CAD JSON,待照片/CAD金标,questions/U08/U08-01-R3D.json
+U08,动力电池底部结构与防护,U08-02-F2D,F-2D,L3,大众 ID.4 可更换铝合金电池下护板｜正向二维设计,ID.4,Volkswagen,named_part,CAD JSON,仅工程预评分,questions/U08/U08-02-F2D.json
+U08,动力电池底部结构与防护,U08-02-F3D,F-3D,L3,大众 ID.4 可更换铝合金电池下护板｜正向三维设计,ID.4,Volkswagen,named_part,CAD JSON,仅工程预评分,questions/U08/U08-02-F3D.json
+U08,动力电池底部结构与防护,U08-02-R2D,R-2D,L3,大众 ID.4 可更换铝合金电池下护板｜照片逆向二维,ID.4,Volkswagen,named_part,CAD JSON,待照片/CAD金标,questions/U08/U08-02-R2D.json
+U08,动力电池底部结构与防护,U08-02-R3D,R-3D,L3,大众 ID.4 可更换铝合金电池下护板｜照片逆向三维,ID.4,Volkswagen,named_part,CAD JSON,待照片/CAD金标,questions/U08/U08-02-R3D.json
+U08,动力电池底部结构与防护,U08-03-F2D,F-2D,L4,比亚迪海豹 CTB 车身承载式电池包｜正向二维设计,SEAL,BYD,named_assembly,CAD JSON,仅工程预评分,questions/U08/U08-03-F2D.json
+U08,动力电池底部结构与防护,U08-03-F3D,F-3D,L4,比亚迪海豹 CTB 车身承载式电池包｜正向三维设计,SEAL,BYD,named_assembly,CAD JSON,仅工程预评分,questions/U08/U08-03-F3D.json
+U08,动力电池底部结构与防护,U08-03-R2D,R-2D,L4,比亚迪海豹 CTB 车身承载式电池包｜照片逆向二维,SEAL,BYD,named_assembly,CAD JSON,待照片/CAD金标,questions/U08/U08-03-R2D.json
+U08,动力电池底部结构与防护,U08-03-R3D,R-3D,L4,比亚迪海豹 CTB 车身承载式电池包｜照片逆向三维,SEAL,BYD,named_assembly,CAD JSON,待照片/CAD金标,questions/U08/U08-03-R3D.json
+U08,动力电池底部结构与防护,U08-04-F2D,F-2D,L4,小鹏 G6 电池与下车体承载集成结构｜正向二维设计,G6,XPENG,architecture_derived,CAD JSON,仅工程预评分,questions/U08/U08-04-F2D.json
+U08,动力电池底部结构与防护,U08-04-F3D,F-3D,L4,小鹏 G6 电池与下车体承载集成结构｜正向三维设计,G6,XPENG,architecture_derived,CAD JSON,仅工程预评分,questions/U08/U08-04-F3D.json
+U08,动力电池底部结构与防护,U08-04-R2D,R-2D,L4,小鹏 G6 电池与下车体承载集成结构｜照片逆向二维,G6,XPENG,architecture_derived,CAD JSON,待照片/CAD金标,questions/U08/U08-04-R2D.json
+U08,动力电池底部结构与防护,U08-04-R3D,R-3D,L4,小鹏 G6 电池与下车体承载集成结构｜照片逆向三维,G6,XPENG,architecture_derived,CAD JSON,待照片/CAD金标,questions/U08/U08-04-R3D.json
+U08,动力电池底部结构与防护,U08-05-F2D,F-2D,L3,特斯拉 Model 3 高压电池前滑撬护板｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U08/U08-05-F2D.json
+U08,动力电池底部结构与防护,U08-05-F3D,F-3D,L3,特斯拉 Model 3 高压电池前滑撬护板｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U08/U08-05-F3D.json
+U08,动力电池底部结构与防护,U08-05-R2D,R-2D,L3,特斯拉 Model 3 高压电池前滑撬护板｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U08/U08-05-R2D.json
+U08,动力电池底部结构与防护,U08-05-R3D,R-3D,L3,特斯拉 Model 3 高压电池前滑撬护板｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U08/U08-05-R3D.json
+U08,动力电池底部结构与防护,U08-06-F2D,F-2D,L3,特斯拉 Model 3 高压电池后滑撬护板｜正向二维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U08/U08-06-F2D.json
+U08,动力电池底部结构与防护,U08-06-F3D,F-3D,L3,特斯拉 Model 3 高压电池后滑撬护板｜正向三维设计,Model 3,Tesla,named_part,CAD JSON,仅工程预评分,questions/U08/U08-06-F3D.json
+U08,动力电池底部结构与防护,U08-06-R2D,R-2D,L3,特斯拉 Model 3 高压电池后滑撬护板｜照片逆向二维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U08/U08-06-R2D.json
+U08,动力电池底部结构与防护,U08-06-R3D,R-3D,L3,特斯拉 Model 3 高压电池后滑撬护板｜照片逆向三维,Model 3,Tesla,named_part,CAD JSON,待照片/CAD金标,questions/U08/U08-06-R3D.json

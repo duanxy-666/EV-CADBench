@@ -1,0 +1,104 @@
+{
+  "id": "U02-03-F2D",
+  "unit": "U02",
+  "component_id": "U02-03",
+  "task_type": "F-2D",
+  "target": "2d",
+  "title": "小米 YU7 双腔空气弹簧｜正向二维设计",
+  "difficulty": "L4",
+  "question_text": "【U02 单元｜F-2D】设计对象：小米 YU7 双腔空气弹簧。需体现的真实机械结构类别为：双腔空气弹簧的上盖、下座和双腔外包络。设计轴线与接口：弹簧座轴线和上下固定接口。题目给定右手坐标系，X×Y×Z 设计外包络 225×225×310 mm；接口基准：axial_in 中心[-94.5, 0, 155.0] mm，孔/接口轴向[1, 0, 0]，参考径67.5 mm；axial_out 中心[94.5, 0, 155.0] mm，孔/接口轴向[1, 0, 0]，参考径67.5 mm。预留禁入长方体中心[29.2, -76.5, 155.0] mm、尺寸[22.5, 31.5, 77.5] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。请输出 TOP(XY)、FRONT(XZ)、RIGHT(YZ) 三个可编辑二维正交视图的 CAD JSON，画出实际可见的外轮廓、接口孔轴/定位圈，给出已知尺寸的 annotations，不得只把外包络画成矩形替代零件。设计验收关注：只验证刚性接口与行程包络，不依据照片推定气囊材料；请保持图元闭合和多视图投影关系一致。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 225,
+        "y": 225,
+        "z": 310
+      },
+      "interface_features": [
+        {
+          "id": "axial_in",
+          "center_mm": [
+            -94.5,
+            0,
+            155.0
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "nominal_diameter_mm": 67.5
+        },
+        {
+          "id": "axial_out",
+          "center_mm": [
+            94.5,
+            0,
+            155.0
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "nominal_diameter_mm": 67.5
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          29.2,
+          -76.5,
+          155.0
+        ],
+        "size_mm": [
+          22.5,
+          31.5,
+          77.5
+        ]
+      },
+      "length_tolerance_mm": 1.9,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "mm",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "critical_interface": "弹簧座轴线和上下固定接口",
+    "functional_rule": "只验证刚性接口与行程包络，不依据照片推定气囊材料",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "XIAOMI_YU7",
+    "source_url": "https://www.mi.com/sg/discover/article?id=4951",
+    "source_evidence_level": "named_part",
+    "vehicle": "YU7",
+    "configuration": "2025+（以具体配置为准）",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

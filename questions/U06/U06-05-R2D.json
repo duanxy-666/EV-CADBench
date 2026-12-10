@@ -1,0 +1,50 @@
+{
+  "id": "U06-05-R2D",
+  "unit": "U06",
+  "component_id": "U06-05",
+  "task_type": "R-2D",
+  "target": "2d",
+  "title": "蔚来 ET5 后电驱系统机械总成｜照片逆向二维",
+  "difficulty": "L4",
+  "question_text": "【U06 单元｜R-2D】目标零件：蔚来 ET5 后电驱系统机械总成。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：传动端与输出端、上下面、安装支脚局部及必要的实物装配姿态。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。观察重点：后电驱系统机壳的电机侧筒体与传动侧非对称壳。请从照片重建 TOP、FRONT、RIGHT 三个正交投影的 CAD JSON，还原可见轮廓、孔系和基准关系，尤其要确认：后电驱输出轴与安装脚的相对定位。对于散热筋、盖板接缝与背面凹槽，若照片无从确定具体形状或尺寸，请在 unknowns 中标记，而不是照搬其他车型的结构。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "传动端与输出端、上下面、安装支脚局部及必要的实物装配姿态"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "normalized",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2"
+    ],
+    "critical_interface": "后电驱输出轴与安装脚的相对定位",
+    "functional_rule": "安装脚不侵入输出轴运动空间",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "NIO_ET5_REACH",
+    "source_url": "https://cdn-udp-public.eu.nio.com/www-nio/cdn-static/luban/nextjs/images/bf990d389d9a18fe9f93fc8c86ccc3ac8284cd6b114938b46447cd3f37213561/esg/regulations/ET5_Communication_REACH_Art.33.pdf",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "ET5 AWD",
+    "configuration": "2022+",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

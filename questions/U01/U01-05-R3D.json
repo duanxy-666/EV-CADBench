@@ -1,0 +1,52 @@
+{
+  "id": "U01-05-R3D",
+  "unit": "U01",
+  "component_id": "U01-05",
+  "task_type": "R-3D",
+  "target": "3d",
+  "title": "特斯拉 Model 3 前副车架｜照片逆向三维",
+  "difficulty": "L4",
+  "question_text": "【U01 单元｜R-3D】目标零件：特斯拉 Model 3 前副车架。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：实物的顶面、底面、侧面及连接座局部照片，确保能看到筋板与腔口。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。重建内容包括：前副车架主结构及前下臂安装区域；关键安装基准：前悬架安装基准与车身四点固定接口。请使用受控 CAD JSON 的 parts、features 和必要的装配关系表达实体，优先保证可观察区域的形状、孔轴及接触面正确。特别留意：支架侧面肋、局部孔系和车底被遮挡表面。未公开的内部腔体、精密公差、材料不能从照片唯一确定，应明确写入 unknowns。最终评测会使用相同物理样件的人工审核 CAD/扫描真值，而非其他车型替代品。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "实物的顶面、底面、侧面及连接座局部照片，确保能看到筋板与腔口"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "3d",
+    "units": "normalized",
+    "required_structure": [
+      "parts",
+      "joints",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "critical_interface": "前悬架安装基准与车身四点固定接口",
+    "functional_rule": "悬架连接与电驱空间的禁入区必须区分",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "TESLA_M3_24",
+    "source_url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "Model 3",
+    "configuration": "2024+",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

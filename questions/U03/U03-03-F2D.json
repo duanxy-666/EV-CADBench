@@ -1,0 +1,118 @@
+{
+  "id": "U03-03-F2D",
+  "unit": "U03",
+  "component_id": "U03-03",
+  "task_type": "F-2D",
+  "target": "2d",
+  "title": "蔚来 ET5 左舵转向器｜正向二维设计",
+  "difficulty": "L4",
+  "question_text": "【U03 单元｜F-2D】设计对象：蔚来 ET5 左舵转向器。需体现的真实机械结构类别为：左舵转向器的电机侧非对称固定区及横向齿条壳体。设计轴线与接口：车身三点固定面和齿条两端口。题目给定右手坐标系，X×Y×Z 设计外包络 1100×165×175 mm；接口基准：axial_in 中心[-462.0, 0, 87.5] mm，孔/接口轴向[1, 0, 0]，参考径49.5 mm；axial_out 中心[462.0, 0, 87.5] mm，孔/接口轴向[1, 0, 0]，参考径49.5 mm；chassis_fix 中心[0, 51.1, 87.5] mm，孔/接口轴向[0, 1, 0]，参考径16 mm。预留禁入长方体中心[143.0, -56.1, 87.5] mm、尺寸[110.0, 23.1, 43.8] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。请输出 TOP(XY)、FRONT(XZ)、RIGHT(YZ) 三个可编辑二维正交视图的 CAD JSON，画出实际可见的外轮廓、接口孔轴/定位圈，给出已知尺寸的 annotations，不得只把外包络画成矩形替代零件。设计验收关注：转向器朝向与左右端点不得互换；请保持图元闭合和多视图投影关系一致。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 1100,
+        "y": 165,
+        "z": 175
+      },
+      "interface_features": [
+        {
+          "id": "axial_in",
+          "center_mm": [
+            -462.0,
+            0,
+            87.5
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "nominal_diameter_mm": 49.5
+        },
+        {
+          "id": "axial_out",
+          "center_mm": [
+            462.0,
+            0,
+            87.5
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "nominal_diameter_mm": 49.5
+        },
+        {
+          "id": "chassis_fix",
+          "center_mm": [
+            0,
+            51.1,
+            87.5
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "nominal_diameter_mm": 16
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          143.0,
+          -56.1,
+          87.5
+        ],
+        "size_mm": [
+          110.0,
+          23.1,
+          43.8
+        ]
+      },
+      "length_tolerance_mm": 6.6,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "mm",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "critical_interface": "车身三点固定面和齿条两端口",
+    "functional_rule": "转向器朝向与左右端点不得互换",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "NIO_ET5_REACH",
+    "source_url": "https://cdn-udp-public.eu.nio.com/www-nio/cdn-static/luban/nextjs/images/bf990d389d9a18fe9f93fc8c86ccc3ac8284cd6b114938b46447cd3f37213561/esg/regulations/ET5_Communication_REACH_Art.33.pdf",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "ET5",
+    "configuration": "2022+ 左舵版",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

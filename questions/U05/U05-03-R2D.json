@@ -1,0 +1,50 @@
+{
+  "id": "U05-03-R2D",
+  "unit": "U05",
+  "component_id": "U05-03",
+  "task_type": "R-2D",
+  "target": "2d",
+  "title": "蔚来 ET5 轮端转向节总成｜照片逆向二维",
+  "difficulty": "L4",
+  "question_text": "【U05 单元｜R-2D】目标零件：蔚来 ET5 轮端转向节总成。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：轮端构件的轴向前后两面、上下连接耳和卡钳接口局部。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。观察重点：多连杆后转向节的五处连接耳及轴承座。请从照片重建 TOP、FRONT、RIGHT 三个正交投影的 CAD JSON，还原可见轮廓、孔系和基准关系，尤其要确认：多组连杆球铰轴向与轮毂轴线。对于复杂后侧加强肋与钳体连接面，若照片无从确定具体形状或尺寸，请在 unknowns 中标记，而不是照搬其他车型的结构。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "轮端构件的轴向前后两面、上下连接耳和卡钳接口局部"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "normalized",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2"
+    ],
+    "critical_interface": "多组连杆球铰轴向与轮毂轴线",
+    "functional_rule": "不同连杆安装界面不能重复或错位",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "NIO_ET5_REACH",
+    "source_url": "https://cdn-udp-public.eu.nio.com/www-nio/cdn-static/luban/nextjs/images/bf990d389d9a18fe9f93fc8c86ccc3ac8284cd6b114938b46447cd3f37213561/esg/regulations/ET5_Communication_REACH_Art.33.pdf",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "ET5",
+    "configuration": "2022+",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

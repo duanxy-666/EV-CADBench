@@ -1,0 +1,52 @@
+{
+  "id": "U01-02-R3D",
+  "unit": "U01",
+  "component_id": "U01-02",
+  "task_type": "R-3D",
+  "target": "3d",
+  "title": "小鹏 P7+ 前部一体压铸下车体结构件｜照片逆向三维",
+  "difficulty": "L4",
+  "question_text": "【U01 单元｜R-3D】目标零件：小鹏 P7+ 前部一体压铸下车体结构件。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：实物的顶面、底面、侧面及连接座局部照片，确保能看到筋板与腔口。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。重建内容包括：前部一体压铸构件的开口腔、网状筋板和纵向连接边；关键安装基准：前纵梁连接面与副车架连接台阶。请使用受控 CAD JSON 的 parts、features 和必要的装配关系表达实体，优先保证可观察区域的形状、孔轴及接触面正确。特别留意：非对称铸造表面、前围侧遮挡结构。未公开的内部腔体、精密公差、材料不能从照片唯一确定，应明确写入 unknowns。最终评测会使用相同物理样件的人工审核 CAD/扫描真值，而非其他车型替代品。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "实物的顶面、底面、侧面及连接座局部照片，确保能看到筋板与腔口"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "3d",
+    "units": "normalized",
+    "required_structure": [
+      "parts",
+      "joints",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "critical_interface": "前纵梁连接面与副车架连接台阶",
+    "functional_rule": "需区分车身连接孔和铸件工艺孔，不用孔数代替真实拓扑",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "XPENG_P7PLUS",
+    "source_url": "https://www.xpeng.com/news/01930746569a92fa54be8a0282aa0031",
+    "source_evidence_level": "architecture_derived",
+    "vehicle": "P7+",
+    "configuration": "2024+",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

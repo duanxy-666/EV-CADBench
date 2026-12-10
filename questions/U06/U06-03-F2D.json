@@ -1,0 +1,104 @@
+{
+  "id": "U06-03-F2D",
+  "unit": "U06",
+  "component_id": "U06-03",
+  "task_type": "F-2D",
+  "target": "2d",
+  "title": "现代 IONIQ 5 集成式驱动轴总成（IDA）｜正向二维设计",
+  "difficulty": "L4",
+  "question_text": "【U06 单元｜F-2D】设计对象：现代 IONIQ 5 集成式驱动轴总成（IDA）。需体现的真实机械结构类别为：集成式驱动轴总成的半轴、轮端轴承连接端。设计轴线与接口：驱动轴与轮端轴承的共轴配合关系。题目给定右手坐标系，X×Y×Z 设计外包络 750×180×180 mm；接口基准：axial_in 中心[-315.0, 0, 90.0] mm，孔/接口轴向[1, 0, 0]，参考径54.0 mm；axial_out 中心[315.0, 0, 90.0] mm，孔/接口轴向[1, 0, 0]，参考径54.0 mm。预留禁入长方体中心[97.5, -61.2, 90.0] mm、尺寸[75.0, 25.2, 45.0] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。请输出 TOP(XY)、FRONT(XZ)、RIGHT(YZ) 三个可编辑二维正交视图的 CAD JSON，画出实际可见的外轮廓、接口孔轴/定位圈，给出已知尺寸的 annotations，不得只把外包络画成矩形替代零件。设计验收关注：两端输出轴线与轮毂定位轴一致；请保持图元闭合和多视图投影关系一致。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 750,
+        "y": 180,
+        "z": 180
+      },
+      "interface_features": [
+        {
+          "id": "axial_in",
+          "center_mm": [
+            -315.0,
+            0,
+            90.0
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "nominal_diameter_mm": 54.0
+        },
+        {
+          "id": "axial_out",
+          "center_mm": [
+            315.0,
+            0,
+            90.0
+          ],
+          "axis": [
+            1,
+            0,
+            0
+          ],
+          "nominal_diameter_mm": 54.0
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          97.5,
+          -61.2,
+          90.0
+        ],
+        "size_mm": [
+          75.0,
+          25.2,
+          45.0
+        ]
+      },
+      "length_tolerance_mm": 4.5,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "mm",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "critical_interface": "驱动轴与轮端轴承的共轴配合关系",
+    "functional_rule": "两端输出轴线与轮毂定位轴一致",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "HYUNDAI_EGMP",
+    "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000000812",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "IONIQ 5 / E-GMP",
+    "configuration": "E-GMP量产应用",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

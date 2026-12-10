@@ -1,0 +1,160 @@
+{
+  "id": "U04-04-F2D",
+  "unit": "U04",
+  "component_id": "U04-04",
+  "task_type": "F-2D",
+  "target": "2d",
+  "title": "小鹏 G6 前通风制动盘｜正向二维设计",
+  "difficulty": "L3",
+  "question_text": "【U04 单元｜F-2D】设计对象：小鹏 G6 前通风制动盘。需体现的真实机械结构类别为：前通风制动盘的双摩擦面与中间通风道。设计轴线与接口：中央定位孔轴线与螺栓圆周孔系。题目给定右手坐标系，X×Y×Z 设计外包络 350×350×40 mm；接口基准：bolt_1 中心[101.5, 0.0, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；bolt_2 中心[31.4, 96.5, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；bolt_3 中心[-82.1, 59.7, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；bolt_4 中心[-82.1, -59.7, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；bolt_5 中心[31.4, -96.5, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；central_datum 中心[0, 0, 8.0] mm，孔/接口轴向[0, 0, 1]，参考径87.5 mm。预留禁入长方体中心[45.5, -119.0, 20.0] mm、尺寸[35.0, 49.0, 10.0] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。请输出 TOP(XY)、FRONT(XZ)、RIGHT(YZ) 三个可编辑二维正交视图的 CAD JSON，画出实际可见的外轮廓、接口孔轴/定位圈，给出已知尺寸的 annotations，不得只把外包络画成矩形替代零件。设计验收关注：通风道不能被误建成实心盘，摩擦面轴向分隔；请保持图元闭合和多视图投影关系一致。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 350,
+        "y": 350,
+        "z": 40
+      },
+      "interface_features": [
+        {
+          "id": "bolt_1",
+          "center_mm": [
+            101.5,
+            0.0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "bolt_2",
+          "center_mm": [
+            31.4,
+            96.5,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "bolt_3",
+          "center_mm": [
+            -82.1,
+            59.7,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "bolt_4",
+          "center_mm": [
+            -82.1,
+            -59.7,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "bolt_5",
+          "center_mm": [
+            31.4,
+            -96.5,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "central_datum",
+          "center_mm": [
+            0,
+            0,
+            8.0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 87.5
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          45.5,
+          -119.0,
+          20.0
+        ],
+        "size_mm": [
+          35.0,
+          49.0,
+          10.0
+        ]
+      },
+      "length_tolerance_mm": 2.1,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "mm",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "critical_interface": "中央定位孔轴线与螺栓圆周孔系",
+    "functional_rule": "通风道不能被误建成实心盘，摩擦面轴向分隔",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "XPENG_G6",
+    "source_url": "https://www.xpeng.com/ae/g6specs.html",
+    "source_evidence_level": "named_part",
+    "vehicle": "G6",
+    "configuration": "2025版官方配置",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

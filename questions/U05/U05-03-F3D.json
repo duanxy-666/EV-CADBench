@@ -1,0 +1,120 @@
+{
+  "id": "U05-03-F3D",
+  "unit": "U05",
+  "component_id": "U05-03",
+  "task_type": "F-3D",
+  "target": "3d",
+  "title": "蔚来 ET5 轮端转向节总成｜正向三维设计",
+  "difficulty": "L4",
+  "question_text": "【U05 单元｜F-3D】设计对象：蔚来 ET5 轮端转向节总成。需创建能表达以下形态的参数化 CAD：多连杆后转向节的五处连接耳及轴承座。空间基准：多组连杆球铰轴向与轮毂轴线。题目给定右手坐标系，X×Y×Z 设计外包络 350×285×290 mm；接口基准：fixed_joint_1 中心[-108.5, -71.2, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；fixed_joint_2 中心[-108.5, 71.2, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；moving_joint 中心[108.5, 22.8, 145.0] mm，孔/接口轴向[0, 1, 0]，参考径8 mm。预留禁入长方体中心[45.5, -96.9, 145.0] mm、尺寸[35.0, 39.9, 72.5] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。提交一份单根 JSON，使用受控参数化特征序列及零件位姿描述非对称实体、孔槽、局部圆角与必要的多体接口；不要直接提交STEP、Python脚本或渲染图。功能检查重点：不同连杆安装界面不能重复或错位。CAD 必须是真正可计算的有效实体，而不是用外包络盒或任意零件名称代替完整几何。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 350,
+        "y": 285,
+        "z": 290
+      },
+      "interface_features": [
+        {
+          "id": "fixed_joint_1",
+          "center_mm": [
+            -108.5,
+            -71.2,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "fixed_joint_2",
+          "center_mm": [
+            -108.5,
+            71.2,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "moving_joint",
+          "center_mm": [
+            108.5,
+            22.8,
+            145.0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "nominal_diameter_mm": 8
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          45.5,
+          -96.9,
+          145.0
+        ],
+        "size_mm": [
+          35.0,
+          39.9,
+          72.5
+        ]
+      },
+      "length_tolerance_mm": 2.1,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "3d",
+    "units": "mm",
+    "required_structure": [
+      "parts",
+      "joints",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "critical_interface": "多组连杆球铰轴向与轮毂轴线",
+    "functional_rule": "不同连杆安装界面不能重复或错位",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "NIO_ET5_REACH",
+    "source_url": "https://cdn-udp-public.eu.nio.com/www-nio/cdn-static/luban/nextjs/images/bf990d389d9a18fe9f93fc8c86ccc3ac8284cd6b114938b46447cd3f37213561/esg/regulations/ET5_Communication_REACH_Art.33.pdf",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "ET5",
+    "configuration": "2022+",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

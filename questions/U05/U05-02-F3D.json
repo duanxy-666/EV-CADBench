@@ -1,0 +1,162 @@
+{
+  "id": "U05-02-F3D",
+  "unit": "U05",
+  "component_id": "U05-02",
+  "task_type": "F-3D",
+  "target": "3d",
+  "title": "特斯拉 Model 3 后轮毂轴承单元｜正向三维设计",
+  "difficulty": "L3",
+  "question_text": "【U05 单元｜F-3D】设计对象：特斯拉 Model 3 后轮毂轴承单元。需创建能表达以下形态的参数化 CAD：后轮毂轴承单元的法兰、轴承支承筒和紧固孔系。空间基准：轮轴中心线和轮辋五孔安装圆周。题目给定右手坐标系，X×Y×Z 设计外包络 235×235×140 mm；接口基准：bolt_1 中心[68.1, 0.0, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；bolt_2 中心[21.1, 64.8, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；bolt_3 中心[-55.1, 40.1, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；bolt_4 中心[-55.1, -40.1, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；bolt_5 中心[21.1, -64.8, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；central_datum 中心[0, 0, 28.0] mm，孔/接口轴向[0, 0, 1]，参考径58.8 mm。预留禁入长方体中心[30.6, -79.9, 70.0] mm、尺寸[23.5, 32.9, 35.0] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。提交一份单根 JSON，使用受控参数化特征序列及零件位姿描述非对称实体、孔槽、局部圆角与必要的多体接口；不要直接提交STEP、Python脚本或渲染图。功能检查重点：轮轴、轴承孔和车轮安装孔系的同轴定位。CAD 必须是真正可计算的有效实体，而不是用外包络盒或任意零件名称代替完整几何。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 235,
+        "y": 235,
+        "z": 140
+      },
+      "interface_features": [
+        {
+          "id": "bolt_1",
+          "center_mm": [
+            68.1,
+            0.0,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "bolt_2",
+          "center_mm": [
+            21.1,
+            64.8,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "bolt_3",
+          "center_mm": [
+            -55.1,
+            40.1,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "bolt_4",
+          "center_mm": [
+            -55.1,
+            -40.1,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "bolt_5",
+          "center_mm": [
+            21.1,
+            -64.8,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "central_datum",
+          "center_mm": [
+            0,
+            0,
+            28.0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 58.8
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          30.6,
+          -79.9,
+          70.0
+        ],
+        "size_mm": [
+          23.5,
+          32.9,
+          35.0
+        ]
+      },
+      "length_tolerance_mm": 1.4,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "3d",
+    "units": "mm",
+    "required_structure": [
+      "parts",
+      "joints",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3",
+      "D4",
+      "D6"
+    ],
+    "critical_interface": "轮轴中心线和轮辋五孔安装圆周",
+    "functional_rule": "轮轴、轴承孔和车轮安装孔系的同轴定位",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "TESLA_M3_24",
+    "source_url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "Model 3",
+    "configuration": "2024+",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

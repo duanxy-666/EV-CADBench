@@ -1,0 +1,50 @@
+{
+  "id": "U06-01-R2D",
+  "unit": "U06",
+  "component_id": "U06-01",
+  "task_type": "R-2D",
+  "target": "2d",
+  "title": "特斯拉 Model 3 前驱动半轴｜照片逆向二维",
+  "difficulty": "L4",
+  "question_text": "【U06 单元｜R-2D】目标零件：特斯拉 Model 3 前驱动半轴。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：传动端与输出端、上下面、安装支脚局部及必要的实物装配姿态。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。观察重点：前驱动半轴的杆身与两端等速万向节壳体。请从照片重建 TOP、FRONT、RIGHT 三个正交投影的 CAD JSON，还原可见轮廓、孔系和基准关系，尤其要确认：输入输出轴的共轴基准与端部连接方向。对于球笼内部滚道和防尘波纹套，若照片无从确定具体形状或尺寸，请在 unknowns 中标记，而不是照搬其他车型的结构。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "传动端与输出端、上下面、安装支脚局部及必要的实物装配姿态"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "normalized",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2"
+    ],
+    "critical_interface": "输入输出轴的共轴基准与端部连接方向",
+    "functional_rule": "半轴运动包络与连接端轴线连续",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "TESLA_M3_24",
+    "source_url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/",
+    "source_evidence_level": "named_assembly",
+    "vehicle": "Model 3 Dual Motor",
+    "configuration": "2024+ 双电机版",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

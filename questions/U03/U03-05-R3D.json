@@ -1,0 +1,52 @@
+{
+  "id": "U03-05-R3D",
+  "unit": "U03",
+  "component_id": "U03-05",
+  "task_type": "R-3D",
+  "target": "3d",
+  "title": "奔驰 EQS 后桥转向执行机构｜照片逆向三维",
+  "difficulty": "L4",
+  "question_text": "【U03 单元｜R-3D】目标零件：奔驰 EQS 后桥转向执行机构。正式题目必须补齐同一物理样件、同一版本的真实摄影资料：转向器或转向连杆的前后面、两端视角及电机或球头接头特写。图片不带尺寸标注；若不存在可靠标尺，统一使用相对尺度 normalized，不强迫输出毫米绝对值。重建内容包括：后桥转向执行器的中部驱动壳与双端输出拉杆；关键安装基准：后桥转向执行器纵向安装面及左右端口。请使用受控 CAD JSON 的 parts、features 和必要的装配关系表达实体，优先保证可观察区域的形状、孔轴及接触面正确。特别留意：侧向电机凸出、密封护套和隐藏输出连接。未公开的内部腔体、精密公差、材料不能从照片唯一确定，应明确写入 unknowns。最终评测会使用相同物理样件的人工审核 CAD/扫描真值，而非其他车型替代品。",
+  "input": {
+    "modality": "real_photographs",
+    "photos": [],
+    "dimensioned_drawing_allowed": false,
+    "engineering_conditions": null,
+    "photography_requirement": "转向器或转向连杆的前后面、两端视角及电机或球头接头特写"
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "3d",
+    "units": "normalized",
+    "required_structure": [
+      "parts",
+      "joints",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3",
+      "D4"
+    ],
+    "critical_interface": "后桥转向执行器纵向安装面及左右端口",
+    "functional_rule": "两端输出应满足同一机构的行程方向要求",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "同款实物摄影+匹配的CAD/扫描金标缺失",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "MERCEDES_EQS",
+    "source_url": "https://group.mercedes-benz.com/technology/innovation/development/accident-free-driving.html",
+    "source_evidence_level": "architecture_derived",
+    "vehicle": "EQS",
+    "configuration": "已量产后轮转向配置",
+    "dimension_origin": "not_provided",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}

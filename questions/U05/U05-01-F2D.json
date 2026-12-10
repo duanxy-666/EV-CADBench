@@ -1,0 +1,118 @@
+{
+  "id": "U05-01-F2D",
+  "unit": "U05",
+  "component_id": "U05-01",
+  "task_type": "F-2D",
+  "target": "2d",
+  "title": "特斯拉 Model 3 前转向节｜正向二维设计",
+  "difficulty": "L4",
+  "question_text": "【U05 单元｜F-2D】设计对象：特斯拉 Model 3 前转向节。需体现的真实机械结构类别为：前转向节的轮毂轴承座、上下悬架连接耳和卡钳安装叉。设计轴线与接口：轴承中心轴、主销连接方向和卡钳孔轴。题目给定右手坐标系，X×Y×Z 设计外包络 335×270×270 mm；接口基准：fixed_joint_1 中心[-103.8, -67.5, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；fixed_joint_2 中心[-103.8, 67.5, 0] mm，孔/接口轴向[0, 0, 1]，参考径8 mm；moving_joint 中心[103.8, 21.6, 135.0] mm，孔/接口轴向[0, 1, 0]，参考径8 mm。预留禁入长方体中心[43.6, -91.8, 135.0] mm、尺寸[33.5, 37.8, 67.5] mm。这是 Benchmark 自行设定的工程设计工况，不是厂家量产尺寸。请输出 TOP(XY)、FRONT(XZ)、RIGHT(YZ) 三个可编辑二维正交视图的 CAD JSON，画出实际可见的外轮廓、接口孔轴/定位圈，给出已知尺寸的 annotations，不得只把外包络画成矩形替代零件。设计验收关注：多安装轴线非共线，轴承座必须保留真实孔腔；请保持图元闭合和多视图投影关系一致。",
+  "input": {
+    "modality": "text",
+    "photos": [],
+    "dimensioned_drawing_allowed": null,
+    "engineering_conditions": {
+      "dimension_provenance": "benchmark_authored_not_oem_manufacturing_dimensions",
+      "coordinate_system": "right-handed XYZ; origin at envelope center; XY top view, XZ front view, YZ right view",
+      "envelope_mm": {
+        "x": 335,
+        "y": 270,
+        "z": 270
+      },
+      "interface_features": [
+        {
+          "id": "fixed_joint_1",
+          "center_mm": [
+            -103.8,
+            -67.5,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "fixed_joint_2",
+          "center_mm": [
+            -103.8,
+            67.5,
+            0
+          ],
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "nominal_diameter_mm": 8
+        },
+        {
+          "id": "moving_joint",
+          "center_mm": [
+            103.8,
+            21.6,
+            135.0
+          ],
+          "axis": [
+            0,
+            1,
+            0
+          ],
+          "nominal_diameter_mm": 8
+        }
+      ],
+      "keepout_box_mm": {
+        "center_mm": [
+          43.6,
+          -91.8,
+          135.0
+        ],
+        "size_mm": [
+          33.5,
+          37.8,
+          67.5
+        ]
+      },
+      "length_tolerance_mm": 2.0,
+      "axis_tolerance_deg": 2.0,
+      "notes": "评测自定义接口尺寸，仅用于可重复的工程设计题；不能视为该厂商量产零件实际尺寸。"
+    },
+    "photography_requirement": null
+  },
+  "expected_answer": {
+    "format": "single_json_object",
+    "schema_version": "evcad-3.0",
+    "target": "2d",
+    "units": "mm",
+    "required_structure": [
+      "views",
+      "annotations",
+      "unknowns"
+    ]
+  },
+  "assessment": {
+    "planned_dimensions": [
+      "D1",
+      "D2",
+      "D3"
+    ],
+    "critical_interface": "轴承中心轴、主销连接方向和卡钳孔轴",
+    "functional_rule": "多安装轴线非共线，轴承座必须保留真实孔腔",
+    "grading_ready": false,
+    "reference_cad": null,
+    "contract_reviewed": false,
+    "blocker": "题设是自定义工况，尚无工程师复核的完整评分合同/几何真值",
+    "formal_benchmark_pass": null
+  },
+  "provenance": {
+    "source_id": "TESLA_M3_24",
+    "source_url": "https://service.tesla.com/docs/Model3/ServiceManual/2024/en-us/",
+    "source_evidence_level": "named_part",
+    "vehicle": "Model 3",
+    "configuration": "2024+",
+    "dimension_origin": "benchmark_authored",
+    "source_claim_scope": "量产车型或部件类别的存在性，不担保已取得原厂精确CAD"
+  }
+}
